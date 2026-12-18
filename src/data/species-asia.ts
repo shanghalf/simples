@@ -1,0 +1,1852 @@
+import type { Species } from './types.ts';
+
+// Plants and mushrooms of South-East Asian gardens, markets and roadsides.
+// The Vietnamese name follows the English one so that both can be searched.
+
+const YEAR_ROUND = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12];
+
+export const asiaSpecies: Species[] = [
+  {
+    slug: 'gotu-kola',
+    latin: 'Centella asiatica',
+    commonNames: ['Gotu kola', 'Rau má', 'Asiatic pennywort'],
+    family: 'Apiaceae',
+    kind: 'plant',
+    summary:
+      'A creeping herb of wet ground with coin-shaped leaves, drunk as a cooling green juice across South-East Asia. Its extracts are among the better-studied plant treatments for healing skin and leg veins.',
+    partsUsed: ['Leaves', 'Whole plant'],
+    medicinalUses: [
+      {
+        purpose: 'skin',
+        use: 'Extract on wounds, burns and scars to speed healing',
+        evidence: 'early',
+        preparation: 'Cream or gel with standardised extract',
+      },
+      {
+        purpose: 'heart',
+        use: 'Extract for heavy, swollen legs from weak veins',
+        evidence: 'trials',
+        preparation: 'Standardised triterpene extract tablets',
+      },
+      {
+        purpose: 'cognition',
+        use: 'Taken for memory and mental clarity',
+        evidence: 'early',
+        preparation: 'Fresh juice, tea or capsules',
+      },
+      {
+        purpose: 'mood',
+        use: 'Taken to ease anxiety',
+        evidence: 'early',
+        preparation: 'Capsules or tea',
+      },
+    ],
+    food: {
+      rating: 'good',
+      parts: 'Leaves and stalks',
+      notes:
+        'Blended with water and sugar as nước rau má, eaten raw in salads, or cooked in soup with prawns. Wash well: it grows in wet ground that is often dirty.',
+    },
+    compounds: [
+      {
+        name: 'Asiaticoside',
+        pubchemName: 'asiaticoside',
+        group: 'Triterpene saponin',
+        foundIn: 'Leaves',
+        effect: 'Stimulates collagen production in healing skin.',
+      },
+      {
+        name: 'Madecassoside',
+        pubchemName: 'madecassoside',
+        group: 'Triterpene saponin',
+        foundIn: 'Leaves',
+        effect: 'Anti-inflammatory. A common ingredient of scar and “cica” creams.',
+      },
+      {
+        name: 'Asiatic acid',
+        pubchemName: 'asiatic acid',
+        group: 'Triterpene',
+        foundIn: 'Leaves',
+        effect: 'Formed from asiaticoside in the body. Protects nerve cells in animal studies.',
+      },
+    ],
+    range: {
+      native: 'Tropical and subtropical Asia, Africa, Australia and the Pacific.',
+      continents: ['asia', 'africa', 'oceania', 'north-america', 'south-america'],
+      habitat: 'Damp ground: paddy bunds, ditches, lawns, pond edges and garden pots.',
+      harvest: 'Leaves all year in the tropics, in the warm months elsewhere.',
+      harvestMonths: YEAR_ROUND,
+    },
+    identification: [
+      'Round to kidney-shaped leaves with a scalloped edge and a deep notch where the stalk joins',
+      'Creeping stems that root at every joint',
+      'Tiny pinkish flowers hidden at ground level',
+    ],
+    lookalikes: [
+      {
+        name: 'Water pennywort',
+        latin: 'Hydrocotyle verticillata',
+        risk: 'harmless',
+        tell: 'The stalk joins the middle of a fully round leaf, like an umbrella, with no notch.',
+      },
+    ],
+    safety: {
+      caution: 'low',
+      avoidIf: ['Pregnancy, at medicinal doses', 'Liver disease'],
+      interactions: ['May add to sedatives', 'May add to diabetes medicines'],
+      note: 'A few cases of liver injury are reported with long use of concentrated extracts.',
+    },
+    buy: ['dried herb', 'capsules', 'extract cream', 'seeds'],
+  },
+  {
+    slug: 'fish-mint',
+    latin: 'Houttuynia cordata',
+    commonNames: ['Fish mint', 'Diếp cá', 'Chameleon plant'],
+    family: 'Saururaceae',
+    kind: 'plant',
+    summary:
+      'A heart-leaved herb of shady, wet ground whose crushed leaves smell of raw fish. Eaten raw with grilled food in Vietnam and used across East Asia for chest and urinary infections.',
+    partsUsed: ['Leaves', 'Whole plant', 'Rhizome'],
+    medicinalUses: [
+      {
+        purpose: 'respiratory',
+        use: 'Taken for coughs, chest infections and sore throats',
+        evidence: 'traditional',
+        preparation: 'Fresh leaf juice or decoction',
+      },
+      {
+        purpose: 'urinary',
+        use: 'Drunk to flush the urinary tract',
+        evidence: 'traditional',
+        preparation: 'Tea of the dried herb',
+      },
+      {
+        purpose: 'digestion',
+        use: 'Eaten raw for constipation and piles',
+        evidence: 'traditional',
+        preparation: 'Fresh leaves, eaten or juiced',
+      },
+      {
+        purpose: 'skin',
+        use: 'Crushed leaf on boils and insect bites',
+        evidence: 'traditional',
+        preparation: 'Fresh leaf poultice',
+      },
+    ],
+    food: {
+      rating: 'good',
+      parts: 'Leaves, and the rhizome in south-west China',
+      notes:
+        'Served raw on the herb plate with grilled meat, spring rolls and fish. The fishy smell fades when it is cooked or dried.',
+    },
+    compounds: [
+      {
+        name: 'Houttuynin',
+        pubchemName: 'decanoyl acetaldehyde',
+        group: 'Aldehyde',
+        foundIn: 'Fresh leaves',
+        effect: 'Gives the fishy smell. Antibacterial in lab tests, and unstable once the leaf is dried.',
+      },
+      {
+        name: '2-Undecanone',
+        pubchemName: '2-undecanone',
+        group: 'Ketone',
+        foundIn: 'Essential oil',
+        effect: 'The main oil component after drying. Anti-inflammatory in animal studies.',
+      },
+      {
+        name: 'Quercitrin',
+        pubchemName: 'quercitrin',
+        group: 'Flavonoid',
+        foundIn: 'Leaves',
+        effect: 'Thought to cause the diuretic effect.',
+      },
+    ],
+    range: {
+      native:
+        'East and South-East Asia, from the Himalaya to Japan and Java. An invasive garden escape in Europe and North America.',
+      continents: ['asia', 'europe', 'north-america', 'oceania'],
+      habitat: 'Wet, shady ground: stream banks, ditches, damp garden corners.',
+      harvest: 'Leaves all year in the tropics, late spring to autumn elsewhere.',
+      harvestMonths: [4, 5, 6, 7, 8, 9, 10],
+    },
+    identification: [
+      'Heart-shaped leaves on reddish stalks, alternating up the stem',
+      'Strong raw-fish smell when crushed',
+      'A yellow flower spike above four white petal-like bracts',
+    ],
+    lookalikes: [
+      {
+        name: 'Wild betel',
+        latin: 'Piper sarmentosum',
+        risk: 'harmless',
+        tell: 'Glossy, deeply veined leaves that smell peppery, not fishy. It is the lá lốt used to wrap grilled beef.',
+      },
+    ],
+    safety: {
+      caution: 'low',
+      avoidIf: ['Pregnancy, at medicinal doses'],
+      interactions: [],
+      note: 'Injections made from the plant caused severe allergic reactions in China and were withdrawn. Eating and drinking it has not shown the same risk.',
+    },
+    buy: ['dried herb', 'capsules', 'live plant'],
+  },
+  {
+    slug: 'perilla',
+    latin: 'Perilla frutescens',
+    commonNames: ['Perilla', 'Tía tô', 'Shiso'],
+    family: 'Lamiaceae',
+    kind: 'plant',
+    summary:
+      'An annual of the mint family with frilled leaves, purple beneath in the Vietnamese kind. A kitchen herb first, and the standard home remedy for a fresh cold: stirred into hot rice porridge to bring on a sweat.',
+    partsUsed: ['Leaves', 'Stems', 'Seeds'],
+    medicinalUses: [
+      {
+        purpose: 'respiratory',
+        use: 'Leaf in hot porridge or tea at the start of a cold',
+        evidence: 'traditional',
+        preparation: 'Fresh leaves in rice porridge, or tea',
+      },
+      {
+        purpose: 'respiratory',
+        use: 'Leaf extract for seasonal hay fever',
+        evidence: 'early',
+        preparation: 'Extract standardised for rosmarinic acid',
+      },
+      {
+        purpose: 'digestion',
+        use: 'Eaten with seafood to settle the stomach, and taken for nausea',
+        evidence: 'traditional',
+        preparation: 'Fresh leaves or tea',
+      },
+    ],
+    food: {
+      rating: 'choice',
+      parts: 'Leaves, flower spikes and seeds',
+      notes:
+        'Raw with grilled meat and noodles, cooked with snails and aubergine, or pickled. The seeds give a cooking oil rich in omega-3.',
+    },
+    compounds: [
+      {
+        name: 'Perillaldehyde',
+        pubchemName: 'perillaldehyde',
+        group: 'Monoterpene',
+        foundIn: 'Leaf oil',
+        effect: 'Gives the scent. Antimicrobial, and calming in animal studies.',
+      },
+      {
+        name: 'Rosmarinic acid',
+        pubchemName: 'rosmarinic acid',
+        group: 'Phenolic acid',
+        foundIn: 'Leaves',
+        effect: 'Damps down allergic inflammation. The basis of the hay fever trials.',
+      },
+      {
+        name: 'Luteolin',
+        pubchemName: 'luteolin',
+        group: 'Flavonoid',
+        foundIn: 'Leaves and seeds',
+        effect: 'Anti-inflammatory and anti-allergic in lab studies.',
+      },
+      {
+        name: 'Perilla ketone',
+        pubchemName: 'perilla ketone',
+        group: 'Furan ketone',
+        foundIn: 'Some wild strains, most when flowering',
+        effect: 'Damages the lungs of grazing cattle and horses. Kitchen varieties contain little.',
+        hazard: true,
+      },
+    ],
+    range: {
+      native:
+        'The Himalaya to East and South-East Asia. Naturalised in the eastern United States.',
+      continents: ['asia', 'north-america', 'europe'],
+      habitat: 'Gardens and pots. Self-seeds along paths, field edges and waste ground.',
+      harvest: 'Leaves through the warm season, before the plant sets seed.',
+      harvestMonths: [5, 6, 7, 8, 9, 10],
+      cultivated: true,
+    },
+    identification: [
+      'Broad, toothed, wrinkled leaves in opposite pairs on a square stem',
+      'Leaves green above and purple below, or purple throughout',
+      'Warm scent between mint, cumin and cinnamon',
+    ],
+    lookalikes: [
+      {
+        name: 'Coleus',
+        latin: 'Coleus scutellarioides',
+        risk: 'harmless',
+        tell: 'An ornamental with boldly patterned leaves and no perilla scent. Not eaten.',
+      },
+    ],
+    safety: {
+      caution: 'low',
+      avoidIf: ['Pregnancy, at medicinal doses'],
+      interactions: ['Seed oil in large amounts may add to anticoagulants'],
+    },
+    buy: ['dried leaf', 'seed oil capsules', 'seeds'],
+  },
+  {
+    slug: 'lemongrass',
+    latin: 'Cymbopogon citratus',
+    commonNames: ['Lemongrass', 'Sả'],
+    family: 'Poaceae',
+    kind: 'plant',
+    summary:
+      'A clumping tropical grass with a lemon-scented base. A staple of South-East Asian cooking, and the main herb in the steam bath Vietnamese families use for a cold.',
+    partsUsed: ['Stalk bases', 'Leaves'],
+    medicinalUses: [
+      {
+        purpose: 'respiratory',
+        use: 'Steam inhaled and sweated under a blanket at the start of a cold or flu',
+        evidence: 'traditional',
+        preparation: 'Leaves boiled with other aromatic herbs as a steam bath',
+      },
+      {
+        purpose: 'digestion',
+        use: 'Tea for bloating, cramps and a heavy stomach',
+        evidence: 'traditional',
+        preparation: 'Tea of bruised stalks, often with ginger',
+      },
+      {
+        purpose: 'mood',
+        use: 'Scent or tea to ease tension',
+        evidence: 'early',
+        preparation: 'Tea, or diffused essential oil',
+      },
+      {
+        purpose: 'skin',
+        use: 'Diluted oil on fungal skin infections',
+        evidence: 'early',
+        preparation: 'Essential oil diluted in a carrier oil',
+      },
+    ],
+    food: {
+      rating: 'choice',
+      parts: 'The pale lower stalk',
+      notes:
+        'Bruised whole in broths, or sliced very finely into marinades, curries and salads. The green leaves are too tough to eat but make good tea.',
+    },
+    compounds: [
+      {
+        name: 'Citral',
+        pubchemName: 'citral',
+        group: 'Monoterpene aldehyde',
+        foundIn: 'Essential oil, about three quarters of it',
+        effect: 'Gives the lemon scent. Antifungal and antibacterial in lab tests.',
+      },
+      {
+        name: 'Myrcene',
+        pubchemName: 'myrcene',
+        group: 'Monoterpene',
+        foundIn: 'Essential oil',
+        effect: 'Pain-relieving and sedative in animal studies.',
+      },
+      {
+        name: 'Geraniol',
+        pubchemName: 'geraniol',
+        group: 'Monoterpene alcohol',
+        foundIn: 'Essential oil',
+        effect: 'Rose-scented. Repels insects.',
+      },
+    ],
+    range: {
+      native: 'Maritime South-East Asia. Grown throughout the tropics.',
+      continents: ['asia', 'africa', 'south-america', 'north-america', 'oceania'],
+      habitat: 'Gardens, field borders and pots, in full sun. Rarely found truly wild.',
+      harvest: 'Stalks all year in the tropics. Cut at ground level once they are finger-thick.',
+      harvestMonths: YEAR_ROUND,
+      cultivated: true,
+    },
+    identification: [
+      'Dense clump of arching, rough-edged, blue-green blades up to 1.5 m',
+      'Swollen, pale, layered base like a thin leek',
+      'Clean lemon scent when a leaf is crushed',
+    ],
+    lookalikes: [
+      {
+        name: 'Citronella grass',
+        latin: 'Cymbopogon nardus',
+        risk: 'harmless',
+        tell: 'Reddish stalk bases and a harsher, soapy smell. Grown for insect repellent, not for cooking.',
+      },
+    ],
+    safety: {
+      caution: 'low',
+      avoidIf: ['Pregnancy, at medicinal doses'],
+      interactions: [],
+      note: 'The undiluted essential oil irritates skin. The leaf edges can cut fingers.',
+    },
+    buy: ['dried leaf', 'essential oil', 'live plant'],
+  },
+  {
+    slug: 'stinking-passionflower',
+    latin: 'Passiflora foetida',
+    commonNames: ['Stinking passionflower', 'Lạc tiên', 'Chùm bao'],
+    family: 'Passifloraceae',
+    kind: 'plant',
+    summary:
+      'A hairy vine that scrambles over fences and waste ground, its small fruit wrapped in a green lacy cage. In Vietnam it is the first plant people name for poor sleep, and it is listed in the national pharmacopoeia for that use.',
+    partsUsed: ['Leafy stems', 'Ripe fruit'],
+    medicinalUses: [
+      {
+        purpose: 'sleep',
+        use: 'Taken in the evening for trouble falling asleep and restless, dream-filled sleep',
+        evidence: 'traditional',
+        preparation: 'Decoction of the dried vine, or a syrup, often with lotus embryo and coral tree leaf',
+      },
+      {
+        purpose: 'mood',
+        use: 'Taken for nervous tension and palpitations',
+        evidence: 'traditional',
+        preparation: 'Tea of the dried vine',
+      },
+    ],
+    food: {
+      rating: 'minor',
+      parts: 'Fully ripe yellow-orange fruit, and cooked young shoots',
+      notes:
+        'The ripe fruit is sweet and children eat it straight from the vine. Young shoots are boiled as a vegetable. Never eat green fruit or raw leaves.',
+    },
+    compounds: [
+      {
+        name: 'Vitexin',
+        pubchemName: 'vitexin',
+        group: 'Flavonoid',
+        foundIn: 'Leaves and stems',
+        effect: 'Calming in animal studies. Thought to act on the same receptors as sedative drugs.',
+      },
+      {
+        name: 'Isovitexin',
+        pubchemName: 'isovitexin',
+        group: 'Flavonoid',
+        foundIn: 'Leaves and stems',
+        effect: 'A close relative of vitexin with similar calming activity in animals.',
+      },
+      {
+        name: 'Cyanogenic glycosides',
+        group: 'Glycosides',
+        foundIn: 'Unripe fruit and raw leaves',
+        effect: 'Release cyanide when chewed. Destroyed by ripening, drying and boiling.',
+        hazard: true,
+      },
+    ],
+    range: {
+      native:
+        'Tropical America. Now a common weed across tropical Asia, Africa, northern Australia and the Pacific.',
+      continents: ['south-america', 'north-america', 'asia', 'africa', 'oceania'],
+      habitat: 'Fences, hedges, roadsides, field edges and waste ground, in sun.',
+      harvest: 'Leafy stems all year in the tropics, best while flowering. Fruit when it turns yellow-orange.',
+      harvestMonths: YEAR_ROUND,
+    },
+    identification: [
+      'Three-lobed, softly hairy leaves with a rank smell when crushed',
+      'White to pale purple passionflowers, 3 to 5 cm across',
+      'Marble-sized fruit enclosed in a cage of sticky, feathery green bracts',
+    ],
+    lookalikes: [
+      {
+        name: 'Other wild passion vines',
+        latin: 'Passiflora species',
+        risk: 'toxic',
+        tell: 'Only this species wraps its fruit in a feathery cage. Several others have fruit that stays poisonous.',
+      },
+    ],
+    safety: {
+      caution: 'medium',
+      avoidIf: ['Pregnancy and breastfeeding', 'Before driving or using machinery'],
+      interactions: ['Adds to sleeping pills, sedatives and alcohol'],
+      note: 'Use only dried or boiled leaf and fully ripe fruit.',
+    },
+    buy: ['dried herb', 'syrup', 'seeds'],
+  },
+  {
+    slug: 'sacred-lotus',
+    latin: 'Nelumbo nucifera',
+    commonNames: ['Sacred lotus', 'Sen'],
+    family: 'Nelumbonaceae',
+    kind: 'plant',
+    summary:
+      'The pink water flower of Asian ponds, of which every part is used. The seeds and rhizome are food, the leaf wraps rice, and the bitter green embryo inside each seed is a standard evening tea for sleep.',
+    partsUsed: ['Seed embryo', 'Seeds', 'Leaves', 'Rhizome', 'Stamens'],
+    medicinalUses: [
+      {
+        purpose: 'sleep',
+        use: 'Embryo tea for restlessness and trouble sleeping',
+        evidence: 'traditional',
+        preparation: 'A pinch of dried embryos (tâm sen) steeped as tea',
+      },
+      {
+        purpose: 'digestion',
+        use: 'Seeds for chronic loose stools and poor appetite',
+        evidence: 'traditional',
+        preparation: 'Seeds cooked in porridge or sweet soup',
+      },
+      {
+        purpose: 'metabolic',
+        use: 'Leaf tea for weight and blood fats',
+        evidence: 'early',
+        preparation: 'Dried leaf tea or extract',
+      },
+    ],
+    food: {
+      rating: 'choice',
+      parts: 'Seeds, rhizome, young stems, and stamens for scenting tea',
+      notes:
+        'Seeds go into sweet soups and festival cakes, the rhizome is sliced into stir-fries and soups, and young stems are pickled for salad. Remove the green embryo unless you want its bitterness.',
+    },
+    compounds: [
+      {
+        name: 'Neferine',
+        pubchemName: 'neferine',
+        group: 'Alkaloid',
+        foundIn: 'Seed embryo',
+        effect: 'Sedative and blood-pressure-lowering in animal studies.',
+      },
+      {
+        name: 'Liensinine',
+        pubchemName: 'liensinine',
+        group: 'Alkaloid',
+        foundIn: 'Seed embryo',
+        effect: 'Relaxes blood vessels and steadies heart rhythm in lab studies.',
+      },
+      {
+        name: 'Nuciferine',
+        pubchemName: 'nuciferine',
+        group: 'Alkaloid',
+        foundIn: 'Leaves',
+        effect: 'Acts on dopamine and serotonin receptors. Reduces fat build-up in animal studies.',
+      },
+    ],
+    range: {
+      native: 'Warm Asia, from Iran to Japan, and northern Australia.',
+      continents: ['asia', 'oceania', 'europe', 'north-america'],
+      habitat: 'Still, shallow, muddy water: ponds, lakes, flooded fields.',
+      harvest: 'Flowers and leaves in summer, seeds from late summer, rhizomes in autumn and winter.',
+      harvestMonths: [6, 7, 8, 9, 10],
+      cultivated: true,
+    },
+    identification: [
+      'Round, water-shedding leaves up to 60 cm, held above the water on prickly stalks',
+      'Large pink or white flowers on separate tall stalks',
+      'A flat-topped seed head like a shower rose, with seeds sunk in holes',
+    ],
+    lookalikes: [
+      {
+        name: 'Water lilies',
+        latin: 'Nymphaea species',
+        risk: 'harmless',
+        tell: 'Leaves float on the surface and have a slit to the centre. No shower-rose seed head.',
+      },
+    ],
+    safety: {
+      caution: 'low',
+      avoidIf: ['Low blood pressure, for the embryo', 'Constipation, for the seeds'],
+      interactions: ['The embryo may add to sedatives and blood pressure medicines'],
+    },
+    buy: ['dried seeds', 'dried embryo tea', 'dried leaf', 'seeds for planting'],
+  },
+  {
+    slug: 'sensitive-plant',
+    latin: 'Mimosa pudica',
+    commonNames: ['Sensitive plant', 'Mắc cỡ', 'Xấu hổ', 'Trinh nữ'],
+    family: 'Fabaceae',
+    kind: 'plant',
+    summary:
+      'The prickly creeping weed whose leaves fold shut when touched. Common on every tropical roadside, and used in Vietnamese folk medicine for sleep and for aching backs.',
+    partsUsed: ['Leafy stems', 'Root'],
+    medicinalUses: [
+      {
+        purpose: 'sleep',
+        use: 'Taken before bed for sleeplessness and nervous agitation',
+        evidence: 'traditional',
+        preparation: 'Decoction of the dried leafy stems',
+      },
+      {
+        purpose: 'pain',
+        use: 'Root for back pain and aching joints',
+        evidence: 'traditional',
+        preparation: 'Sliced root, roasted, then decocted or steeped in rice spirit',
+      },
+    ],
+    food: null,
+    compounds: [
+      {
+        name: 'Mimosine',
+        pubchemName: 'mimosine',
+        group: 'Non-protein amino acid',
+        foundIn: 'Whole plant, most in seeds and young shoots',
+        effect: 'Blocks cell division. Causes hair loss and goitre in animals that graze on it.',
+        hazard: true,
+      },
+      {
+        name: 'Orientin',
+        pubchemName: 'orientin',
+        group: 'Flavonoid',
+        foundIn: 'Leaves',
+        effect: 'Antioxidant. Calming in animal studies.',
+      },
+      {
+        name: 'Tannins',
+        group: 'Polyphenols',
+        foundIn: 'Root',
+        effect: 'Astringent. The reason the root is also used for diarrhoea.',
+      },
+    ],
+    range: {
+      native: 'Tropical America. Now a weed throughout the tropics.',
+      continents: ['south-america', 'north-america', 'asia', 'africa', 'oceania'],
+      habitat: 'Roadsides, lawns, pastures, waste ground and field edges, in sun.',
+      harvest: 'All year. Stems while flowering, roots from older plants.',
+      harvestMonths: YEAR_ROUND,
+    },
+    identification: [
+      'Feathery leaves that fold and droop within seconds of being touched',
+      'Pink pompom flower heads about 1 cm across',
+      'Reddish, prickly stems that sprawl along the ground',
+    ],
+    lookalikes: [
+      {
+        name: 'Giant sensitive plant',
+        latin: 'Mimosa diplotricha',
+        risk: 'toxic',
+        tell: 'A much larger scrambler with four-angled stems lined with hooked prickles. Its leaves fold slowly. Poisonous to livestock.',
+      },
+    ],
+    safety: {
+      caution: 'medium',
+      avoidIf: ['Pregnancy and breastfeeding', 'Thyroid disease', 'Long-term use'],
+      interactions: ['Adds to sedatives'],
+      note: 'Because of mimosine, keep to short courses and traditional amounts.',
+    },
+    buy: ['dried herb', 'capsules', 'seeds'],
+  },
+  {
+    slug: 'coral-tree',
+    latin: 'Erythrina variegata',
+    commonNames: ['Indian coral tree', 'Vông nem', 'Tiger’s claw'],
+    family: 'Fabaceae',
+    kind: 'plant',
+    summary:
+      'A thorny coastal tree with scarlet claw-shaped flowers, often planted as a living fence. Its leaves wrap Vietnamese fermented pork and are drunk as an evening tea for sleep.',
+    partsUsed: ['Leaves', 'Bark'],
+    medicinalUses: [
+      {
+        purpose: 'sleep',
+        use: 'Leaf tea for trouble sleeping and restlessness',
+        evidence: 'traditional',
+        preparation: 'Dried leaves as tea, or young leaves cooked in soup',
+      },
+      {
+        purpose: 'mood',
+        use: 'Taken to settle anxiety',
+        evidence: 'traditional',
+        preparation: 'Leaf tea',
+      },
+      {
+        purpose: 'pain',
+        use: 'Bark for rheumatic pain',
+        evidence: 'traditional',
+        preparation: 'Bark decoction',
+      },
+    ],
+    food: {
+      rating: 'minor',
+      parts: 'Young leaves',
+      notes:
+        'Used to wrap nem chua, and eaten cooked in soup as a mild sedative vegetable. The seeds are poisonous.',
+    },
+    compounds: [
+      {
+        name: 'Hypaphorine',
+        pubchemName: 'hypaphorine',
+        group: 'Indole alkaloid',
+        foundIn: 'Seeds and leaves',
+        effect: 'Lengthens sleep in mice.',
+      },
+      {
+        name: 'Erysovine',
+        pubchemName: 'erysovine',
+        group: 'Erythrina alkaloid',
+        foundIn: 'Leaves, bark and seeds',
+        effect: 'Calming in small amounts. In large amounts it relaxes muscles the way curare does.',
+        hazard: true,
+      },
+      {
+        name: 'Erythraline',
+        pubchemName: 'erythraline',
+        group: 'Erythrina alkaloid',
+        foundIn: 'Bark and seeds',
+        effect: 'Sedative and anti-inflammatory in animal studies.',
+      },
+    ],
+    range: {
+      native: 'Coasts from East Africa and India through South-East Asia to the Pacific.',
+      continents: ['asia', 'africa', 'oceania'],
+      habitat: 'Coastal forest, village hedges, gardens and roadsides.',
+      harvest: 'Leaves in the growing season, before the tree drops them to flower.',
+      harvestMonths: [4, 5, 6, 7, 8, 9, 10],
+      cultivated: true,
+    },
+    identification: [
+      'Leaves of three broad, triangular leaflets, the middle one largest',
+      'Trunk and branches set with short black thorns',
+      'Dense clusters of scarlet, claw-shaped flowers on bare branches',
+    ],
+    lookalikes: [
+      {
+        name: 'Other coral trees',
+        latin: 'Erythrina species',
+        risk: 'toxic',
+        tell: 'Many ornamental species look alike and differ in alkaloid strength. Use only trees known locally as vông nem.',
+      },
+    ],
+    safety: {
+      caution: 'medium',
+      avoidIf: ['Pregnancy and breastfeeding', 'Low blood pressure', 'Before driving'],
+      interactions: ['Adds to sedatives, muscle relaxants and alcohol'],
+      note: 'Never eat the seeds.',
+    },
+    buy: ['dried leaf', 'seeds'],
+  },
+  {
+    slug: 'bitter-melon',
+    latin: 'Momordica charantia',
+    commonNames: ['Bitter melon', 'Khổ qua', 'Mướp đắng', 'Bitter gourd'],
+    family: 'Cucurbitaceae',
+    kind: 'plant',
+    summary:
+      'A climbing gourd with warty, intensely bitter fruit, eaten as a vegetable across Asia. The most widely used food plant for blood sugar, with human trials that are mixed.',
+    partsUsed: ['Unripe fruit', 'Leaves'],
+    medicinalUses: [
+      {
+        purpose: 'metabolic',
+        use: 'Fruit or juice to lower blood sugar in type 2 diabetes',
+        evidence: 'early',
+        preparation: 'Fresh juice, dried slices as tea, or capsules',
+      },
+      {
+        purpose: 'skin',
+        use: 'Leaf bath for heat rash in children',
+        evidence: 'traditional',
+        preparation: 'Leaves boiled in bath water',
+      },
+    ],
+    food: {
+      rating: 'good',
+      parts: 'Unripe green fruit, with seeds and pith removed',
+      notes:
+        'Stuffed with pork in soup, stir-fried with egg, or sliced raw over ice with dried shredded meat. Salting or blanching takes off some bitterness.',
+    },
+    compounds: [
+      {
+        name: 'Charantin',
+        group: 'Steroidal glycoside mixture',
+        foundIn: 'Fruit',
+        effect: 'Lowers blood sugar in animal studies.',
+      },
+      {
+        name: 'Momordicin I',
+        pubchemName: 'momordicin I',
+        group: 'Cucurbitane triterpene',
+        foundIn: 'Leaves and fruit',
+        effect: 'One of the bitter principles. Improves glucose uptake in lab studies.',
+      },
+      {
+        name: 'Vicine',
+        pubchemName: 'vicine',
+        group: 'Pyrimidine glycoside',
+        foundIn: 'Seeds',
+        effect: 'Can trigger the breakdown of red blood cells in people with G6PD deficiency.',
+        hazard: true,
+      },
+    ],
+    range: {
+      native: 'Tropical Africa and Asia. Grown and naturalised throughout the tropics.',
+      continents: ['asia', 'africa', 'south-america', 'north-america', 'oceania'],
+      habitat: 'Garden trellises and fences. A small-fruited wild form climbs through hedges.',
+      harvest: 'Fruit while green and firm, through the warm season.',
+      harvestMonths: [5, 6, 7, 8, 9, 10],
+      cultivated: true,
+    },
+    identification: [
+      'Slender vine with tendrils and deeply lobed, hand-shaped leaves',
+      'Small yellow five-petalled flowers',
+      'Spindle-shaped warty fruit that ripens orange and splits to show red-coated seeds',
+    ],
+    lookalikes: [
+      {
+        name: 'Gac',
+        latin: 'Momordica cochinchinensis',
+        risk: 'harmless',
+        tell: 'A far larger vine with round, spiny fruit the size of a small melon.',
+      },
+    ],
+    safety: {
+      caution: 'medium',
+      avoidIf: ['Pregnancy', 'G6PD deficiency', 'Young children, for the seeds and ripe red seed coats'],
+      interactions: ['Adds to diabetes medicines and insulin: blood sugar can drop too far'],
+    },
+    buy: ['dried slices', 'capsules', 'seeds'],
+  },
+  {
+    slug: 'guava',
+    latin: 'Psidium guajava',
+    commonNames: ['Guava', 'Ổi'],
+    family: 'Myrtaceae',
+    kind: 'plant',
+    summary:
+      'A small fruit tree with flaking bark, grown in gardens across the tropics. The young leaves and buds are the household remedy for diarrhoea wherever it grows.',
+    partsUsed: ['Young leaves and buds', 'Fruit'],
+    medicinalUses: [
+      {
+        purpose: 'digestion',
+        use: 'Leaf for sudden diarrhoea',
+        evidence: 'early',
+        preparation: 'Decoction of young leaves and buds, or the buds chewed with a little salt',
+      },
+      {
+        purpose: 'metabolic',
+        use: 'Leaf tea with meals to blunt the rise in blood sugar',
+        evidence: 'early',
+        preparation: 'Leaf tea',
+      },
+      {
+        purpose: 'pain',
+        use: 'Leaf extract for period pain',
+        evidence: 'early',
+        preparation: 'Standardised leaf extract capsules',
+      },
+    ],
+    food: {
+      rating: 'choice',
+      parts: 'Fruit',
+      notes:
+        'Eaten crisp and slightly green with chilli salt, or ripe and soft. Very high in vitamin C. Unripe fruit is binding.',
+    },
+    compounds: [
+      {
+        name: 'Quercetin',
+        pubchemName: 'quercetin',
+        group: 'Flavonoid',
+        foundIn: 'Leaves',
+        effect: 'Relaxes the gut wall and slows its movement, the proposed reason it eases diarrhoea.',
+      },
+      {
+        name: 'Guaijaverin',
+        pubchemName: 'guaijaverin',
+        group: 'Flavonoid',
+        foundIn: 'Leaves',
+        effect: 'Antibacterial in lab tests, including against the bacteria of tooth decay.',
+      },
+      {
+        name: 'Ellagic acid',
+        pubchemName: 'ellagic acid',
+        group: 'Polyphenol',
+        foundIn: 'Leaves and bark',
+        effect: 'Astringent: tightens the gut lining and reduces fluid loss.',
+      },
+    ],
+    range: {
+      native: 'Tropical America. Grown and naturalised throughout the tropics and subtropics.',
+      continents: ['south-america', 'north-america', 'asia', 'africa', 'oceania'],
+      habitat: 'Gardens, orchards, roadsides and secondary scrub.',
+      harvest: 'Young leaves all year. Fruit mainly in the rainy season.',
+      harvestMonths: YEAR_ROUND,
+      cultivated: true,
+    },
+    identification: [
+      'Smooth, copper-coloured bark that flakes in patches',
+      'Opposite, oval leaves with prominent sunken veins, aromatic when crushed',
+      'White flowers with a brush of stamens, then round to pear-shaped fruit',
+    ],
+    lookalikes: [],
+    safety: {
+      caution: 'low',
+      avoidIf: ['Constipation'],
+      interactions: ['Leaf tea may add to diabetes medicines'],
+      note: 'Diarrhoea with fever, blood, or lasting more than two days needs a doctor, and small children need rehydration first.',
+    },
+    buy: ['dried leaf', 'leaf extract capsules', 'seeds'],
+  },
+  {
+    slug: 'andrographis',
+    latin: 'Andrographis paniculata',
+    commonNames: ['Andrographis', 'Xuyên tâm liên', 'King of bitters'],
+    family: 'Acanthaceae',
+    kind: 'plant',
+    summary:
+      'A slender annual, bitter in every part, grown across South and South-East Asia. One of the few herbs with consistent trial evidence for shortening colds and sore throats.',
+    partsUsed: ['Leaves', 'Flowering tops'],
+    medicinalUses: [
+      {
+        purpose: 'respiratory',
+        use: 'Extract taken at the first signs of a cold, sore throat or sinus infection',
+        evidence: 'trials',
+        preparation: 'Standardised extract tablets, for up to a week',
+      },
+      {
+        purpose: 'immunity',
+        use: 'Taken through winter to prevent colds',
+        evidence: 'early',
+        preparation: 'Low-dose extract tablets',
+      },
+      {
+        purpose: 'digestion',
+        use: 'Taken for infectious diarrhoea',
+        evidence: 'traditional',
+        preparation: 'Powdered leaf or decoction',
+      },
+    ],
+    food: null,
+    compounds: [
+      {
+        name: 'Andrographolide',
+        pubchemName: 'andrographolide',
+        group: 'Diterpene lactone',
+        foundIn: 'Leaves',
+        effect: 'The main bitter principle. Anti-inflammatory, and the marker used to standardise extracts.',
+      },
+      {
+        name: 'Neoandrographolide',
+        pubchemName: 'neoandrographolide',
+        group: 'Diterpene glycoside',
+        foundIn: 'Leaves',
+        effect: 'Anti-inflammatory and fever-lowering in animal studies.',
+      },
+      {
+        name: '14-Deoxy-11,12-didehydroandrographolide',
+        pubchemName: '14-deoxy-11,12-didehydroandrographolide',
+        group: 'Diterpene lactone',
+        foundIn: 'Leaves and stems',
+        effect: 'Relaxes the airways and lowers blood pressure in animal studies.',
+      },
+    ],
+    range: {
+      native: 'India and Sri Lanka. Grown and naturalised across South-East Asia and the Caribbean.',
+      continents: ['asia', 'north-america'],
+      habitat: 'Garden beds, field edges, roadsides and open waste ground.',
+      harvest: 'Leafy tops as flowering begins, about three months after sowing.',
+      harvestMonths: [8, 9, 10, 11],
+      cultivated: true,
+    },
+    identification: [
+      'Upright annual to 1 m with a four-angled, dark green stem',
+      'Narrow, lance-shaped, hairless leaves in opposite pairs',
+      'Small white flowers with purple marks on the lip, then slim upright pods',
+    ],
+    lookalikes: [],
+    safety: {
+      caution: 'medium',
+      avoidIf: ['Pregnancy and when trying to conceive', 'Autoimmune conditions', 'Before surgery'],
+      interactions: [
+        'May add to anticoagulants and blood pressure medicines',
+        'May work against immunosuppressants',
+      ],
+      note: 'Allergic reactions, some severe, are reported. Stop at any rash or swelling. High doses upset the stomach.',
+    },
+    buy: ['dried herb', 'extract tablets', 'seeds'],
+  },
+  {
+    slug: 'holy-basil',
+    latin: 'Ocimum tenuiflorum',
+    commonNames: ['Holy basil', 'Hương nhu tía', 'Tulsi'],
+    family: 'Lamiaceae',
+    kind: 'plant',
+    summary:
+      'A clove-scented basil, sacred in India and stir-fried with chilli in Thailand. Taken as a daily tea for stress, with a growing set of small human trials.',
+    partsUsed: ['Leaves', 'Flowering tops'],
+    medicinalUses: [
+      {
+        purpose: 'mood',
+        use: 'Taken daily for stress and anxious tension',
+        evidence: 'early',
+        preparation: 'Tea or extract capsules',
+      },
+      {
+        purpose: 'metabolic',
+        use: 'Leaf to lower fasting blood sugar',
+        evidence: 'early',
+        preparation: 'Leaf powder or tea',
+      },
+      {
+        purpose: 'respiratory',
+        use: 'Steam and tea for a cold with a blocked nose',
+        evidence: 'traditional',
+        preparation: 'Tea, or leaves in a steam bath',
+      },
+    ],
+    food: {
+      rating: 'good',
+      parts: 'Leaves',
+      notes:
+        'Thrown into a very hot pan at the last moment with garlic, chilli and minced meat. Loses its clove scent when dried.',
+    },
+    compounds: [
+      {
+        name: 'Eugenol',
+        pubchemName: 'eugenol',
+        group: 'Phenylpropanoid',
+        foundIn: 'Leaf oil',
+        effect: 'Gives the clove scent. Pain-relieving and antibacterial.',
+      },
+      {
+        name: 'Ursolic acid',
+        pubchemName: 'ursolic acid',
+        group: 'Triterpene',
+        foundIn: 'Leaves',
+        effect: 'Anti-inflammatory. Lowers stress hormones in animal studies.',
+      },
+      {
+        name: 'Rosmarinic acid',
+        pubchemName: 'rosmarinic acid',
+        group: 'Phenolic acid',
+        foundIn: 'Leaves',
+        effect: 'Antioxidant and anti-inflammatory.',
+      },
+    ],
+    range: {
+      native: 'India and South-East Asia to northern Australia. Grown in warm gardens worldwide.',
+      continents: ['asia', 'oceania', 'africa'],
+      habitat: 'Gardens, temple yards, field edges and dry waste ground.',
+      harvest: 'Leaves all year in the tropics. Pinch out flower spikes to keep it leafy.',
+      harvestMonths: YEAR_ROUND,
+      cultivated: true,
+    },
+    identification: [
+      'Bushy plant to 60 cm with hairy, often purple-flushed stems',
+      'Small, toothed, slightly furry leaves',
+      'Clove scent, and slender spikes of tiny purplish flowers',
+    ],
+    lookalikes: [
+      {
+        name: 'Thai basil',
+        latin: 'Ocimum basilicum',
+        risk: 'harmless',
+        tell: 'Smooth, glossy leaves on hairless stems, with an aniseed scent.',
+      },
+    ],
+    safety: {
+      caution: 'low',
+      avoidIf: ['Pregnancy and when trying to conceive', 'Before surgery'],
+      interactions: ['May add to anticoagulants', 'May add to diabetes medicines'],
+    },
+    buy: ['dried leaf', 'capsules', 'seeds'],
+  },
+  {
+    slug: 'java-tea',
+    latin: 'Orthosiphon aristatus',
+    commonNames: ['Java tea', 'Râu mèo', 'Cat’s whiskers'],
+    family: 'Lamiaceae',
+    kind: 'plant',
+    summary:
+      'A garden shrub whose white flowers carry long stamens like a cat’s whiskers. The leaf tea is a diuretic used across South-East Asia, and in European herbal medicine, to flush the urinary tract.',
+    partsUsed: ['Leaves', 'Stem tips'],
+    medicinalUses: [
+      {
+        purpose: 'urinary',
+        use: 'Tea to increase urine flow in minor urinary complaints and small kidney stones',
+        evidence: 'traditional',
+        preparation: 'Tea of the dried leaves, with plenty of water through the day',
+      },
+      {
+        purpose: 'heart',
+        use: 'Taken to bring down mildly raised blood pressure',
+        evidence: 'early',
+        preparation: 'Leaf tea or extract',
+      },
+      {
+        purpose: 'pain',
+        use: 'Taken for gout',
+        evidence: 'traditional',
+        preparation: 'Leaf tea',
+      },
+    ],
+    food: null,
+    compounds: [
+      {
+        name: 'Sinensetin',
+        pubchemName: 'sinensetin',
+        group: 'Methoxylated flavone',
+        foundIn: 'Leaves',
+        effect: 'Diuretic in animal studies. The marker used to judge leaf quality.',
+      },
+      {
+        name: 'Eupatorin',
+        pubchemName: 'eupatorin',
+        group: 'Methoxylated flavone',
+        foundIn: 'Leaves',
+        effect: 'Relaxes blood vessels. Anti-inflammatory in lab studies.',
+      },
+      {
+        name: 'Rosmarinic acid',
+        pubchemName: 'rosmarinic acid',
+        group: 'Phenolic acid',
+        foundIn: 'Leaves',
+        effect: 'The most abundant phenolic. Antioxidant, and protects the kidney in animal studies.',
+      },
+    ],
+    range: {
+      native: 'South-East Asia to tropical Australia.',
+      continents: ['asia', 'oceania'],
+      habitat: 'Gardens, forest edges and stream banks, in light shade.',
+      harvest: 'Leaves and stem tips just before flowering, several times a year.',
+      harvestMonths: YEAR_ROUND,
+      cultivated: true,
+    },
+    identification: [
+      'Shrubby herb to 1.5 m with purplish, four-angled stems',
+      'Opposite, diamond-shaped leaves with coarse teeth',
+      'Spikes of white to pale lilac flowers with stamens twice as long as the petals',
+    ],
+    lookalikes: [],
+    safety: {
+      caution: 'low',
+      avoidIf: ['Swelling caused by heart or kidney failure', 'Pregnancy'],
+      interactions: ['May add to diuretics and blood pressure medicines', 'May raise lithium levels'],
+    },
+    buy: ['dried leaf', 'capsules', 'live plant'],
+  },
+  {
+    slug: 'vietnamese-coriander',
+    latin: 'Persicaria odorata',
+    commonNames: ['Vietnamese coriander', 'Rau răm', 'Laksa leaf'],
+    family: 'Polygonaceae',
+    kind: 'plant',
+    summary:
+      'A creeping herb of wet ground with a hot, lemony, coriander-like taste. Eaten with duck eggs, shellfish and chicken salad, in the belief that it warms the stomach against “cold” foods.',
+    partsUsed: ['Leaves', 'Stem tips'],
+    medicinalUses: [
+      {
+        purpose: 'digestion',
+        use: 'Eaten with rich or “cold” foods to prevent bloating and stomach upset',
+        evidence: 'traditional',
+        preparation: 'Fresh leaves, eaten with the meal',
+      },
+      {
+        purpose: 'skin',
+        use: 'Crushed leaf on ringworm and insect bites',
+        evidence: 'traditional',
+        preparation: 'Fresh leaf poultice',
+      },
+    ],
+    food: {
+      rating: 'choice',
+      parts: 'Leaves and tender tips',
+      notes:
+        'Always used raw or added at the end. Essential with fertilised duck egg, in chicken and cabbage salad, and in laksa.',
+    },
+    compounds: [
+      {
+        name: 'Decanal',
+        pubchemName: 'decanal',
+        group: 'Aldehyde',
+        foundIn: 'Leaf oil',
+        effect: 'With dodecanal, gives the coriander-like scent. Antibacterial in lab tests.',
+      },
+      {
+        name: 'Dodecanal',
+        pubchemName: 'dodecanal',
+        group: 'Aldehyde',
+        foundIn: 'Leaf oil',
+        effect: 'The soapy-citrus note, also found in coriander leaf.',
+      },
+      {
+        name: 'Beta-caryophyllene',
+        pubchemName: 'beta-caryophyllene',
+        group: 'Sesquiterpene',
+        foundIn: 'Leaf oil',
+        effect: 'Peppery. Anti-inflammatory in animal studies.',
+      },
+    ],
+    range: {
+      native: 'Mainland South-East Asia.',
+      continents: ['asia'],
+      habitat: 'Wet garden beds, pond margins and paddy edges. Grows well in a pot standing in water.',
+      harvest: 'All year in the tropics.',
+      harvestMonths: YEAR_ROUND,
+      cultivated: true,
+    },
+    identification: [
+      'Narrow, pointed leaves, often with a dark chestnut V-mark',
+      'Jointed, reddish stems that root where they touch the ground',
+      'Hot, lemony coriander scent when crushed',
+    ],
+    lookalikes: [
+      {
+        name: 'Water pepper',
+        latin: 'Persicaria hydropiper',
+        risk: 'irritant',
+        tell: 'Upright, with nodding flower spikes, no coriander scent, and a taste that burns the mouth.',
+      },
+    ],
+    safety: {
+      caution: 'low',
+      avoidIf: ['Pregnancy, in large amounts'],
+      interactions: [],
+    },
+    buy: ['live plant', 'dried leaf'],
+  },
+  {
+    slug: 'mugwort',
+    latin: 'Artemisia vulgaris',
+    commonNames: ['Mugwort', 'Ngải cứu'],
+    family: 'Asteraceae',
+    kind: 'plant',
+    summary:
+      'A tall, bitter, aromatic weed of roadsides, with leaves that are silver beneath. Fried with egg in Vietnam as a tonic, and burned as moxa over acupuncture points across East Asia.',
+    partsUsed: ['Leaves', 'Flowering tops'],
+    medicinalUses: [
+      {
+        purpose: 'pain',
+        use: 'Eaten, drunk or applied warm for period pain',
+        evidence: 'traditional',
+        preparation: 'Leaves fried with egg, as tea, or roasted with salt as a hot compress',
+      },
+      {
+        purpose: 'pain',
+        use: 'Burned near the skin as moxa for joint and back pain',
+        evidence: 'early',
+        preparation: 'Dried, aged leaf rolled into sticks',
+      },
+      {
+        purpose: 'digestion',
+        use: 'Bitter tea before meals for poor appetite',
+        evidence: 'traditional',
+        preparation: 'Weak tea of the dried tops',
+      },
+    ],
+    food: {
+      rating: 'good',
+      parts: 'Young leaves and shoot tips',
+      notes:
+        'Chopped into omelette, simmered with chicken or duck egg in herbal broth, or pounded into rice cakes. Pleasantly bitter. Keep to small servings.',
+    },
+    compounds: [
+      {
+        name: 'Thujone',
+        pubchemName: 'alpha-thujone',
+        group: 'Monoterpene ketone',
+        foundIn: 'Essential oil',
+        effect: 'Toxic to the nervous system in large amounts, and stimulates the womb.',
+        hazard: true,
+      },
+      {
+        name: 'Eucalyptol',
+        pubchemName: 'eucalyptol',
+        group: 'Monoterpene',
+        foundIn: 'Essential oil',
+        effect: 'Fresh, camphor-like scent. Loosens mucus.',
+      },
+      {
+        name: 'Camphor',
+        pubchemName: 'camphor',
+        group: 'Monoterpene ketone',
+        foundIn: 'Essential oil',
+        effect: 'Warming on the skin, and mildly pain-relieving.',
+      },
+    ],
+    range: {
+      native: 'Europe, Asia and north Africa. Naturalised in North America.',
+      continents: ['europe', 'asia', 'africa', 'north-america'],
+      habitat: 'Roadsides, riverbanks, rough ground and garden edges.',
+      harvest: 'Young leaves in spring. Tops just before the flowers open.',
+      harvestMonths: [4, 5, 6, 7, 8],
+    },
+    identification: [
+      'Deeply cut leaves, dark green above and white-felted beneath',
+      'Ribbed, often purplish stems to 1.5 m',
+      'Sage-like scent, and tiny reddish-brown flower heads in loose spikes',
+    ],
+    lookalikes: [
+      {
+        name: 'Monkshood',
+        latin: 'Aconitum napellus',
+        risk: 'deadly',
+        tell: 'Young leaves are similarly cut but glossy, hairless and green on both sides, with no scent.',
+      },
+      {
+        name: 'Common ragweed',
+        latin: 'Ambrosia artemisiifolia',
+        risk: 'irritant',
+        tell: 'Finer, ferny leaves that are green beneath. Its pollen is a strong allergen.',
+      },
+    ],
+    safety: {
+      caution: 'medium',
+      avoidIf: ['Pregnancy', 'Breastfeeding', 'Allergy to the daisy family', 'Epilepsy'],
+      interactions: [],
+      note: 'Food amounts are fine for most adults. Avoid long courses of strong tea or the essential oil.',
+    },
+    buy: ['dried herb', 'moxa sticks', 'seeds'],
+  },
+  {
+    slug: 'indian-borage',
+    latin: 'Coleus amboinicus',
+    commonNames: ['Indian borage', 'Húng chanh', 'Tần dày lá', 'Cuban oregano'],
+    family: 'Lamiaceae',
+    kind: 'plant',
+    summary:
+      'A fleshy, furry-leaved pot herb with a strong oregano scent. The first thing a Vietnamese household reaches for when a child coughs: leaves steamed with rock sugar or honey.',
+    partsUsed: ['Leaves'],
+    medicinalUses: [
+      {
+        purpose: 'respiratory',
+        use: 'Syrup for coughs, sore throats and hoarseness',
+        evidence: 'traditional',
+        preparation: 'Chopped leaves steamed with rock sugar or honey, taken by the spoonful',
+      },
+      {
+        purpose: 'digestion',
+        use: 'Leaf tea for wind and indigestion',
+        evidence: 'traditional',
+        preparation: 'Tea of fresh leaves',
+      },
+      {
+        purpose: 'skin',
+        use: 'Crushed leaf on insect stings and bites',
+        evidence: 'traditional',
+        preparation: 'Fresh leaf, rubbed on',
+      },
+    ],
+    food: {
+      rating: 'good',
+      parts: 'Leaves',
+      notes:
+        'Chopped into sour fish soup, or used where oregano or thyme would be. Strong: a few leaves are enough.',
+    },
+    compounds: [
+      {
+        name: 'Carvacrol',
+        pubchemName: 'carvacrol',
+        group: 'Monoterpene phenol',
+        foundIn: 'Leaf oil',
+        effect: 'Gives the oregano scent. Strongly antibacterial and antifungal in lab tests.',
+      },
+      {
+        name: 'Thymol',
+        pubchemName: 'thymol',
+        group: 'Monoterpene phenol',
+        foundIn: 'Leaf oil',
+        effect: 'Antiseptic. Eases coughing by relaxing the airways.',
+      },
+      {
+        name: 'Beta-caryophyllene',
+        pubchemName: 'beta-caryophyllene',
+        group: 'Sesquiterpene',
+        foundIn: 'Leaf oil',
+        effect: 'Anti-inflammatory in animal studies.',
+      },
+    ],
+    range: {
+      native: 'Probably eastern Africa and India. Grown in pots throughout the tropics.',
+      continents: ['africa', 'asia', 'south-america', 'north-america', 'oceania'],
+      habitat: 'Pots, balconies and garden edges. Roots from any cutting.',
+      harvest: 'All year.',
+      harvestMonths: YEAR_ROUND,
+      cultivated: true,
+    },
+    identification: [
+      'Thick, brittle, velvety leaves with rounded teeth',
+      'Fleshy, sprawling stems',
+      'Powerful oregano and thyme scent at the lightest touch',
+    ],
+    lookalikes: [],
+    safety: {
+      caution: 'low',
+      avoidIf: [],
+      interactions: [],
+      note: 'Do not give honey preparations to babies under one year. The sap can irritate sensitive skin.',
+    },
+    buy: ['live plant', 'dried leaf'],
+  },
+  {
+    slug: 'noni',
+    latin: 'Morinda citrifolia',
+    commonNames: ['Noni', 'Nhàu', 'Indian mulberry'],
+    family: 'Rubiaceae',
+    kind: 'plant',
+    summary:
+      'A small coastal tree with glossy leaves and knobbly fruit that smells of ripe cheese. In Vietnam the root steeped in spirit is a remedy for aching backs, and the fruit juice is sold worldwide as a tonic.',
+    partsUsed: ['Fruit', 'Root', 'Leaves'],
+    medicinalUses: [
+      {
+        purpose: 'pain',
+        use: 'Root or fruit for back pain and stiff joints',
+        evidence: 'early',
+        preparation: 'Sliced root or fruit steeped in rice spirit, or fruit juice',
+      },
+      {
+        purpose: 'heart',
+        use: 'Taken to bring down raised blood pressure',
+        evidence: 'traditional',
+        preparation: 'Root decoction or fruit juice',
+      },
+      {
+        purpose: 'energy',
+        use: 'Juice as a general tonic',
+        evidence: 'early',
+        preparation: 'Fermented fruit juice',
+      },
+    ],
+    food: {
+      rating: 'minor',
+      parts: 'Fruit, and young leaves as a cooked vegetable',
+      notes:
+        'A famine food by smell and taste. Ripe fruit is eaten with salt or sugar, and young leaves wrap grilled or steamed fish.',
+    },
+    compounds: [
+      {
+        name: 'Scopoletin',
+        pubchemName: 'scopoletin',
+        group: 'Coumarin',
+        foundIn: 'Fruit',
+        effect: 'Widens blood vessels and eases pain in animal studies.',
+      },
+      {
+        name: 'Damnacanthal',
+        pubchemName: 'damnacanthal',
+        group: 'Anthraquinone',
+        foundIn: 'Root',
+        effect: 'Anti-inflammatory and sedative in animal studies.',
+      },
+      {
+        name: 'Deacetylasperulosidic acid',
+        pubchemName: 'deacetylasperulosidic acid',
+        group: 'Iridoid',
+        foundIn: 'Fruit',
+        effect: 'The main iridoid of the juice. Antioxidant.',
+      },
+    ],
+    range: {
+      native: 'South-East Asia to northern Australia. Carried across the Pacific and the tropics.',
+      continents: ['asia', 'oceania', 'africa', 'north-america', 'south-america'],
+      habitat: 'Coasts, riverbanks, lava flows, village gardens.',
+      harvest: 'Fruit all year, when it turns pale and soft. Roots from mature trees.',
+      harvestMonths: YEAR_ROUND,
+    },
+    identification: [
+      'Large, glossy, deeply veined oval leaves in opposite pairs',
+      'Small white tubular flowers growing out of a green knob',
+      'Lumpy, potato-sized fruit that turns translucent yellow-white and smells rank',
+    ],
+    lookalikes: [],
+    safety: {
+      caution: 'medium',
+      avoidIf: ['Kidney disease: the juice is high in potassium', 'Liver disease', 'Pregnancy'],
+      interactions: [
+        'May work against warfarin',
+        'Adds potassium on top of some blood pressure medicines',
+      ],
+      note: 'Rare cases of liver injury are reported with daily juice.',
+    },
+    buy: ['dried fruit', 'juice extract', 'capsules'],
+  },
+  {
+    slug: 'chamber-bitter',
+    latin: 'Phyllanthus urinaria',
+    commonNames: ['Chamber bitter', 'Chó đẻ răng cưa', 'Diệp hạ châu'],
+    family: 'Phyllanthaceae',
+    kind: 'plant',
+    summary:
+      'A small weed of pavements and plant pots, carrying a row of tiny fruit under each leafy branch. Used across Asia for the liver and for urinary stones.',
+    partsUsed: ['Whole plant'],
+    medicinalUses: [
+      {
+        purpose: 'digestion',
+        use: 'Taken for liver complaints, including chronic hepatitis B',
+        evidence: 'early',
+        preparation: 'Decoction of the dried plant, or extract tablets',
+      },
+      {
+        purpose: 'urinary',
+        use: 'Tea to help pass small kidney stones',
+        evidence: 'early',
+        preparation: 'Tea of the dried plant, with plenty of water',
+      },
+      {
+        purpose: 'skin',
+        use: 'Crushed plant on boils and itchy rashes',
+        evidence: 'traditional',
+        preparation: 'Fresh plant poultice',
+      },
+    ],
+    food: null,
+    compounds: [
+      {
+        name: 'Corilagin',
+        pubchemName: 'corilagin',
+        group: 'Ellagitannin',
+        foundIn: 'Whole plant',
+        effect: 'Protects liver cells and is antiviral in lab studies.',
+      },
+      {
+        name: 'Geraniin',
+        pubchemName: 'geraniin',
+        group: 'Ellagitannin',
+        foundIn: 'Leaves',
+        effect: 'Antioxidant. Lowers blood pressure in animal studies.',
+      },
+      {
+        name: 'Phyllanthin',
+        pubchemName: 'phyllanthin',
+        group: 'Lignan',
+        foundIn: 'Leaves, more in the related bitter species',
+        effect: 'Protects the liver against toxins in animal studies.',
+      },
+    ],
+    range: {
+      native: 'Tropical and subtropical Asia. Now a weed across the warm parts of the world.',
+      continents: ['asia', 'africa', 'north-america', 'south-america', 'oceania'],
+      habitat: 'Pavement cracks, plant pots, garden beds, field edges.',
+      harvest: 'Whole plant in the rainy season, while it carries fruit.',
+      harvestMonths: [5, 6, 7, 8, 9, 10],
+    },
+    identification: [
+      'Upright plant 20 to 50 cm, with side branches that look like feathery compound leaves',
+      'Small oblong leaflets that close at night',
+      'A row of tiny, warty, reddish fruit hanging under each branch',
+    ],
+    lookalikes: [
+      {
+        name: 'Stonebreaker',
+        latin: 'Phyllanthus amarus',
+        risk: 'harmless',
+        tell: 'Smooth green fruit on short stalks, and a plant that stays green throughout. Used in the same way.',
+      },
+    ],
+    safety: {
+      caution: 'medium',
+      avoidIf: ['Pregnancy and when trying to conceive', 'Long courses without medical follow-up'],
+      interactions: ['May add to diabetes and blood pressure medicines', 'May add to diuretics'],
+      note: 'It does not replace antiviral treatment for hepatitis B.',
+    },
+    buy: ['dried herb', 'extract tablets'],
+  },
+  {
+    slug: 'jiaogulan',
+    latin: 'Gynostemma pentaphyllum',
+    commonNames: ['Jiaogulan', 'Giảo cổ lam', 'Southern ginseng'],
+    family: 'Cucurbitaceae',
+    kind: 'plant',
+    summary:
+      'A slender mountain vine of the gourd family that makes several of the same saponins as ginseng. Drunk as a daily tea, and tested in Vietnamese trials for type 2 diabetes.',
+    partsUsed: ['Leaves', 'Stems'],
+    medicinalUses: [
+      {
+        purpose: 'metabolic',
+        use: 'Tea to lower blood sugar and improve insulin response in type 2 diabetes',
+        evidence: 'early',
+        preparation: 'Tea of the dried leaves, taken daily',
+      },
+      {
+        purpose: 'heart',
+        use: 'Taken to lower cholesterol and blood fats',
+        evidence: 'early',
+        preparation: 'Tea or extract tablets',
+      },
+      {
+        purpose: 'energy',
+        use: 'Taken as a tonic against fatigue',
+        evidence: 'traditional',
+        preparation: 'Tea',
+      },
+    ],
+    food: {
+      rating: 'minor',
+      parts: 'Young leaves and shoots',
+      notes: 'Mostly drunk as a bittersweet tea. Young shoots are sometimes cooked as a green.',
+    },
+    compounds: [
+      {
+        name: 'Gypenosides',
+        group: 'Triterpene saponin mixture',
+        foundIn: 'Leaves and stems',
+        effect:
+          'More than a hundred related saponins. They switch on the cell’s energy sensor, AMPK, in lab studies.',
+      },
+      {
+        name: 'Ginsenoside Rb1',
+        pubchemName: 'ginsenoside Rb1',
+        group: 'Triterpene saponin',
+        foundIn: 'Leaves',
+        effect: 'Identical to a main saponin of ginseng. Improves insulin sensitivity in animal studies.',
+      },
+      {
+        name: 'Rutin',
+        pubchemName: 'rutin',
+        group: 'Flavonoid',
+        foundIn: 'Leaves',
+        effect: 'Antioxidant. Strengthens small blood vessels.',
+      },
+    ],
+    range: {
+      native: 'Southern China and northern Vietnam to Japan, India and Malaysia.',
+      continents: ['asia'],
+      habitat: 'Mountain forest edges and thickets, in shade and humidity. Widely grown for tea.',
+      harvest: 'Leafy stems from summer to autumn.',
+      harvestMonths: [6, 7, 8, 9, 10],
+      cultivated: true,
+    },
+    identification: [
+      'Thin climbing stems with forked tendrils',
+      'Leaves of five, sometimes seven, toothed leaflets spread like a bird’s foot',
+      'Tiny yellow-green star flowers, then pea-sized black berries',
+    ],
+    lookalikes: [
+      {
+        name: 'Bushkiller',
+        latin: 'Causonis japonica',
+        risk: 'harmless',
+        tell: 'A coarser vine of the grape family with fleshy stems, salmon-pink flower discs and no sweet-bitter taste.',
+      },
+    ],
+    safety: {
+      caution: 'low',
+      avoidIf: ['Pregnancy', 'Autoimmune conditions'],
+      interactions: [
+        'Adds to diabetes medicines: watch for low blood sugar',
+        'May add to anticoagulants',
+      ],
+    },
+    buy: ['dried leaf', 'extract capsules', 'seeds'],
+  },
+  {
+    slug: 'wood-ear',
+    latin: 'Auricularia cornea',
+    commonNames: ['Hairy wood ear', 'Mộc nhĩ', 'Nấm mèo', 'Cloud ear'],
+    family: 'Auriculariaceae',
+    kind: 'mushroom',
+    summary:
+      'A rubbery, ear-shaped jelly fungus of dead branches, sold dried in every Asian market. Eaten for its crunch rather than its taste, and long held to keep the blood flowing.',
+    partsUsed: ['Fruiting body'],
+    medicinalUses: [
+      {
+        purpose: 'heart',
+        use: 'Eaten regularly to keep the blood from clotting too readily',
+        evidence: 'traditional',
+        preparation: 'Cooked, as food',
+      },
+      {
+        purpose: 'metabolic',
+        use: 'Eaten to lower cholesterol',
+        evidence: 'traditional',
+        preparation: 'Cooked, as food',
+      },
+    ],
+    food: {
+      rating: 'good',
+      parts: 'Whole fruiting body, fresh or dried',
+      notes:
+        'Soak dried ears until soft, trim the hard base, then slice into stir-fries, spring rolls, soups and steamed meat dishes. Always cook it.',
+    },
+    compounds: [
+      {
+        name: 'Beta-glucans',
+        group: 'Polysaccharides',
+        foundIn: 'Cell walls',
+        effect: 'Soluble fibre. Lowers cholesterol and slows clotting in animal studies.',
+      },
+      {
+        name: 'Adenosine',
+        pubchemName: 'adenosine',
+        group: 'Nucleoside',
+        foundIn: 'Fruiting body',
+        effect: 'Stops platelets from clumping, the likely reason for the blood-thinning reputation.',
+      },
+      {
+        name: 'Melanin',
+        group: 'Pigment',
+        foundIn: 'Outer surface',
+        effect: 'The dark colour. Antioxidant in lab tests.',
+      },
+    ],
+    range: {
+      native: 'Tropics and subtropics worldwide.',
+      continents: ['asia', 'africa', 'oceania', 'south-america', 'north-america'],
+      habitat: 'Dead branches and logs of broadleaved trees, in clusters, after rain.',
+      harvest: 'The rainy season. Everything in shops is cultivated.',
+      harvestMonths: [5, 6, 7, 8, 9, 10],
+      cultivated: true,
+    },
+    identification: [
+      'Ear- or cup-shaped, 3 to 15 cm, rubbery and gelatinous when wet',
+      'Smooth, purplish-brown inner surface',
+      'Outer surface covered in fine grey felt',
+    ],
+    lookalikes: [
+      {
+        name: 'Witches’ butter and other jelly fungi',
+        latin: 'Exidia species',
+        risk: 'harmless',
+        tell: 'Shapeless blobs or brain-like folds, without the ear shape or the felted back.',
+      },
+    ],
+    safety: {
+      caution: 'low',
+      avoidIf: ['Before surgery, in large amounts'],
+      interactions: ['Large regular amounts may add to anticoagulants'],
+      note: 'Do not leave it soaking for more than a few hours at room temperature: soaked wood ear kept too long has caused fatal bacterial poisonings.',
+    },
+    buy: ['dried', 'grow kit'],
+  },
+  {
+    slug: 'straw-mushroom',
+    latin: 'Volvariella volvacea',
+    commonNames: ['Paddy straw mushroom', 'Nấm rơm'],
+    family: 'Pluteaceae',
+    kind: 'mushroom',
+    summary:
+      'The small grey-brown mushroom grown on rice straw all over South-East Asia and picked while still an egg. A good food with one deadly lookalike, the cause of repeated poisonings among Asian migrants abroad.',
+    partsUsed: ['Fruiting body'],
+    medicinalUses: [
+      {
+        purpose: 'metabolic',
+        use: 'Eaten as a low-fat food said to lower cholesterol',
+        evidence: 'traditional',
+        preparation: 'Cooked, as food',
+      },
+      {
+        purpose: 'immunity',
+        use: 'Eaten as a strengthening food in convalescence',
+        evidence: 'traditional',
+        preparation: 'Cooked in soup or porridge',
+      },
+    ],
+    food: {
+      rating: 'choice',
+      parts: 'Unopened “eggs” and young caps',
+      notes:
+        'Silky and mild. Braised with pepper, or added to soups, hotpot and stir-fries. Cook it through: raw, it contains a heat-sensitive toxin.',
+    },
+    compounds: [
+      {
+        name: 'Ergothioneine',
+        pubchemName: 'ergothioneine',
+        group: 'Amino acid',
+        foundIn: 'Fruiting body',
+        effect: 'An antioxidant that humans cannot make and get mostly from mushrooms.',
+      },
+      {
+        name: 'Beta-glucans',
+        group: 'Polysaccharides',
+        foundIn: 'Cell walls',
+        effect: 'Immune-modulating in lab and animal studies.',
+      },
+      {
+        name: 'Volvatoxin A',
+        group: 'Protein',
+        foundIn: 'Raw fruiting body',
+        effect: 'Damages heart muscle cells in lab studies. Destroyed by cooking.',
+        hazard: true,
+      },
+    ],
+    range: {
+      native: 'Tropical and subtropical Asia. Grown widely, and found on compost heaps in warm regions.',
+      continents: ['asia', 'africa', 'north-america', 'oceania'],
+      habitat: 'Rotting rice straw, compost, wood chips and other plant waste, in heat and humidity.',
+      harvest: 'The warm, wet months. Grown all year in the tropics.',
+      harvestMonths: [5, 6, 7, 8, 9, 10],
+      cultivated: true,
+    },
+    identification: [
+      'Starts as a grey-brown egg wrapped in a membrane, which remains as a cup at the base',
+      'Grey, silky-streaked cap, darker in the centre',
+      'Gills that turn pink, a pink spore print, and no ring on the stalk',
+    ],
+    lookalikes: [
+      {
+        name: 'Death cap',
+        latin: 'Amanita phalloides',
+        risk: 'deadly',
+        tell: 'White gills that stay white, a white spore print, a skirt-like ring on the stalk, and it grows from soil under trees, never on straw.',
+      },
+    ],
+    safety: {
+      caution: 'high',
+      avoidIf: ['Picking it wild outside the tropics'],
+      interactions: [],
+      note: 'Buy it or grow it. Young death caps in the egg stage look almost the same, and half a cap can kill.',
+    },
+    buy: ['dried', 'grain spawn', 'grow kit'],
+  },
+  {
+    slug: 'snow-fungus',
+    latin: 'Tremella fuciformis',
+    commonNames: ['Snow fungus', 'Nấm tuyết', 'Mộc nhĩ trắng', 'Silver ear'],
+    family: 'Tremellaceae',
+    kind: 'mushroom',
+    summary:
+      'A translucent white jelly fungus shaped like a frilled flower, simmered into sweet soups across East Asia. Valued for moistening a dry cough and, more recently, as a skincare ingredient.',
+    partsUsed: ['Fruiting body'],
+    medicinalUses: [
+      {
+        purpose: 'respiratory',
+        use: 'Sweet soup for a dry cough and a dry throat',
+        evidence: 'traditional',
+        preparation: 'Simmered until soft with rock sugar, lotus seeds and jujubes',
+      },
+      {
+        purpose: 'skin',
+        use: 'Polysaccharide in creams and drinks to help skin hold moisture',
+        evidence: 'early',
+        preparation: 'Extract in skincare, or the cooked fungus as food',
+      },
+      {
+        purpose: 'immunity',
+        use: 'Polysaccharide extract to support white blood cell counts during cancer treatment',
+        evidence: 'early',
+        preparation: 'Purified polysaccharide, as used in Chinese hospitals',
+      },
+    ],
+    food: {
+      rating: 'good',
+      parts: 'Whole fruiting body, usually sold dried',
+      notes:
+        'Almost tasteless. Soak, trim the hard yellow base, then simmer for an hour or more until it turns soft and the liquid thickens.',
+    },
+    compounds: [
+      {
+        name: 'Glucuronoxylomannan',
+        group: 'Polysaccharide',
+        foundIn: 'Fruiting body',
+        effect: 'Holds many times its weight in water. Immune-modulating in lab and animal studies.',
+      },
+      {
+        name: 'Ergosterol',
+        pubchemName: 'ergosterol',
+        group: 'Sterol',
+        foundIn: 'Cell membranes',
+        effect: 'Turns into vitamin D2 in sunlight or ultraviolet light.',
+      },
+    ],
+    range: {
+      native: 'Tropics and subtropics worldwide, reaching warm temperate regions.',
+      continents: ['asia', 'south-america', 'north-america', 'africa', 'oceania'],
+      habitat: 'Dead branches of broadleaved trees, where it feeds on another fungus living in the wood.',
+      harvest: 'The rainy season. Everything in shops is cultivated.',
+      harvestMonths: [5, 6, 7, 8, 9, 10],
+      cultivated: true,
+    },
+    identification: [
+      'White, translucent, gelatinous cluster of thin, wavy fronds, 5 to 10 cm across',
+      'Grows straight from dead hardwood',
+      'Shrinks hard and yellowish when dry, and swells again in water',
+    ],
+    lookalikes: [
+      {
+        name: 'White jelly fungi',
+        latin: 'Ductifera pululahuana',
+        risk: 'harmless',
+        tell: 'Opaque, lumpy and brain-like rather than leafy and translucent.',
+      },
+    ],
+    safety: {
+      caution: 'low',
+      avoidIf: [],
+      interactions: ['May add to anticoagulants in large amounts'],
+      note: 'Like wood ear, do not leave it soaking for long at room temperature.',
+    },
+    buy: ['dried', 'extract powder', 'grow kit'],
+  },
+];

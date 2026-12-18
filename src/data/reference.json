@@ -1,0 +1,3011 @@
+{
+  "fetchedAt": "2026-12-18",
+  "taxa": {
+    "stinging-nettle": {
+      "inatId": 51884,
+      "inatName": "Urtica dioica",
+      "observations": 168267,
+      "wikipedia": "https://en.wikipedia.org/wiki/Urtica dioica",
+      "photos": [
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/136152034/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/136152034/large.jpg",
+          "width": 1536,
+          "height": 2048,
+          "credit": "no rights reserved, uploaded by Kathy Daniel",
+          "licence": "cc0",
+          "source": "https://www.inaturalist.org/photos/136152034"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/3074809/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/3074809/large.jpg",
+          "width": 1200,
+          "height": 800,
+          "credit": "(c) Drepanostoma, some rights reserved (CC BY), uploaded by Drepanostoma",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/3074809"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/42203045/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/42203045/large.jpg",
+          "width": 1536,
+          "height": 2048,
+          "credit": "no rights reserved",
+          "licence": "cc0",
+          "source": "https://www.inaturalist.org/photos/42203045"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/26527149/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/26527149/large.jpg",
+          "width": 2048,
+          "height": 1536,
+          "credit": "(c) Randy A Nonenmacher, some rights reserved (CC BY)",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/26527149"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/651305869/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/651305869/large.jpg",
+          "width": 2048,
+          "height": 1536,
+          "credit": "(c) Nathan, some rights reserved (CC BY)",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/651305869"
+        }
+      ],
+      "gbifKey": 7960979
+    },
+    "german-chamomile": {
+      "inatId": 77965,
+      "inatName": "Matricaria chamomilla",
+      "observations": 20320,
+      "wikipedia": "https://en.wikipedia.org/wiki/Matricaria chamomilla",
+      "photos": [
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/83129359/medium.jpeg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/83129359/large.jpeg",
+          "width": 2048,
+          "height": 1365,
+          "credit": "(c) Björn Sothmann, some rights reserved (CC BY-SA), uploaded by Björn Sothmann",
+          "licence": "cc-by-sa",
+          "source": "https://www.inaturalist.org/photos/83129359"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/709497501/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/709497501/large.jpg",
+          "width": 932,
+          "height": 1243,
+          "credit": "(c) Beatrix Kammerer, some rights reserved (CC BY)",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/709497501"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/273240457/medium.jpeg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/273240457/large.jpeg",
+          "width": 1296,
+          "height": 2048,
+          "credit": "(c) KAnatoliy, some rights reserved (CC BY)",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/273240457"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/284004354/medium.jpeg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/284004354/large.jpeg",
+          "width": 2048,
+          "height": 1536,
+          "credit": "(c) Alexis Tinker-Tsavalas, some rights reserved (CC BY)",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/284004354"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/115807805/medium.jpeg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/115807805/large.jpeg",
+          "width": 2048,
+          "height": 1365,
+          "credit": "(c) Eleftherios Katsillis, some rights reserved (CC BY)",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/115807805"
+        }
+      ],
+      "gbifKey": 8370958
+    },
+    "elder": {
+      "inatId": 765394,
+      "inatName": "Sambucus nigra",
+      "observations": 98512,
+      "wikipedia": "https://en.wikipedia.org/wiki/Sambucus nigra",
+      "photos": [
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/39872800/medium.jpeg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/39872800/large.jpeg",
+          "width": 2048,
+          "height": 1536,
+          "credit": "(c) Attila Oláh, some rights reserved (CC BY), uploaded by Attila Oláh",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/39872800"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/158849858/medium.jpeg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/158849858/large.jpeg",
+          "width": 2048,
+          "height": 2048,
+          "credit": "no rights reserved, uploaded by Quentin Groom",
+          "licence": "cc0",
+          "source": "https://www.inaturalist.org/photos/158849858"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/81564711/medium.jpeg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/81564711/large.jpeg",
+          "width": 1536,
+          "height": 2048,
+          "credit": "no rights reserved, uploaded by Milla Carne",
+          "licence": "cc0",
+          "source": "https://www.inaturalist.org/photos/81564711"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/110853210/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/110853210/large.jpg",
+          "width": 2048,
+          "height": 1536,
+          "credit": "(c) Andreas Rockstein, some rights reserved (CC BY-SA)",
+          "licence": "cc-by-sa",
+          "source": "https://www.inaturalist.org/photos/110853210"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/81564732/medium.jpeg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/81564732/large.jpeg",
+          "width": 1536,
+          "height": 2048,
+          "credit": "no rights reserved, uploaded by Milla Carne",
+          "licence": "cc0",
+          "source": "https://www.inaturalist.org/photos/81564732"
+        }
+      ],
+      "gbifKey": 2888728
+    },
+    "st-johns-wort": {
+      "inatId": 56077,
+      "inatName": "Hypericum perforatum",
+      "observations": 141123,
+      "wikipedia": "https://en.wikipedia.org/wiki/Hypericum perforatum",
+      "photos": [
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/423519600/medium.jpeg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/423519600/large.jpeg",
+          "width": 2048,
+          "height": 1166,
+          "credit": "(c) Thomas Gyselinck, some rights reserved (CC BY), uploaded by Thomas Gyselinck",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/423519600"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/80103100/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/80103100/large.jpg",
+          "width": 2048,
+          "height": 1536,
+          "credit": "(c) Matt Lavin, some rights reserved (CC BY-SA)",
+          "licence": "cc-by-sa",
+          "source": "https://www.inaturalist.org/photos/80103100"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/80103099/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/80103099/large.jpg",
+          "width": 2048,
+          "height": 2048,
+          "credit": "(c)  Daniel VILLAFRUELA, some rights reserved (CC BY-SA)",
+          "licence": "cc-by-sa",
+          "source": "https://www.inaturalist.org/photos/80103099"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/174199401/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/174199401/large.jpg",
+          "width": 1371,
+          "height": 2048,
+          "credit": "(c) Douglas Goldman, some rights reserved (CC BY-SA), uploaded by Douglas Goldman",
+          "licence": "cc-by-sa",
+          "source": "https://www.inaturalist.org/photos/174199401"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/80103101/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/80103101/large.jpg",
+          "width": 1689,
+          "height": 2048,
+          "credit": "(c) Harry Rose, some rights reserved (CC BY)",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/80103101"
+        }
+      ],
+      "gbifKey": 3189486
+    },
+    "yarrow": {
+      "inatId": 52821,
+      "inatName": "Achillea millefolium",
+      "observations": 353989,
+      "wikipedia": "https://en.wikipedia.org/wiki/Achillea millefolium",
+      "photos": [
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/675281781/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/675281781/large.jpg",
+          "width": 2048,
+          "height": 1371,
+          "credit": "(c) Douglas Goldman, some rights reserved (CC BY-SA), uploaded by Douglas Goldman",
+          "licence": "cc-by-sa",
+          "source": "https://www.inaturalist.org/photos/675281781"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/60794/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/60794/large.jpg",
+          "width": 1360,
+          "height": 2048,
+          "credit": "(c) Frank Mayfield, some rights reserved (CC BY-SA)",
+          "licence": "cc-by-sa",
+          "source": "https://www.inaturalist.org/photos/60794"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/1203420/medium.",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/1203420/large.",
+          "width": 720,
+          "height": 960,
+          "credit": "(c) Jon Sullivan, some rights reserved (CC BY), uploaded by Jon Sullivan",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/1203420"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/79491887/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/79491887/large.jpg",
+          "width": 1536,
+          "height": 2048,
+          "credit": "(c) Eric Lamb, some rights reserved (CC BY)",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/79491887"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/79499674/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/79499674/large.jpg",
+          "width": 1536,
+          "height": 2048,
+          "credit": "(c) Eric Lamb, some rights reserved (CC BY)",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/79499674"
+        }
+      ],
+      "gbifKey": 3120060
+    },
+    "dandelion": {
+      "inatId": 47602,
+      "inatName": "Taraxacum officinale",
+      "observations": 293607,
+      "wikipedia": "https://en.wikipedia.org/wiki/Taraxacum officinale",
+      "photos": [
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/127729932/medium.jpeg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/127729932/large.jpeg",
+          "width": 2048,
+          "height": 1536,
+          "credit": "(c) Jason Grant, some rights reserved (CC BY), uploaded by Jason Grant",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/127729932"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/349813880/medium.jpeg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/349813880/large.jpeg",
+          "width": 2048,
+          "height": 1367,
+          "credit": "(c) Yung-Lun Lin, some rights reserved (CC BY), uploaded by Yung-Lun Lin",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/349813880"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/346880845/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/346880845/large.jpg",
+          "width": 1536,
+          "height": 2048,
+          "credit": "no rights reserved, uploaded by Liz F",
+          "licence": "cc0",
+          "source": "https://www.inaturalist.org/photos/346880845"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/270994509/medium.jpeg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/270994509/large.jpeg",
+          "width": 2048,
+          "height": 1536,
+          "credit": "(c) Gavin Slater, some rights reserved (CC BY), uploaded by Gavin Slater",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/270994509"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/40586286/medium.jpeg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/40586286/large.jpeg",
+          "width": 2048,
+          "height": 1536,
+          "credit": "(c) Syd Cannings, some rights reserved (CC BY)",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/40586286"
+        }
+      ],
+      "gbifKey": 5394163
+    },
+    "ribwort-plantain": {
+      "inatId": 53178,
+      "inatName": "Plantago lanceolata",
+      "observations": 204446,
+      "wikipedia": "https://en.wikipedia.org/wiki/Plantago lanceolata",
+      "photos": [
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/289213594/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/289213594/large.jpg",
+          "width": 1536,
+          "height": 2048,
+          "credit": "(c) Petr Harant, some rights reserved (CC BY), uploaded by Petr Harant",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/289213594"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/191710460/medium.jpeg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/191710460/large.jpeg",
+          "width": 1536,
+          "height": 2048,
+          "credit": "(c) Rand Workman, some rights reserved (CC BY-SA), uploaded by Rand Workman",
+          "licence": "cc-by-sa",
+          "source": "https://www.inaturalist.org/photos/191710460"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/66892509/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/66892509/large.jpg",
+          "width": 1536,
+          "height": 2048,
+          "credit": "(c) Robert Flogaus-Faust, some rights reserved (CC BY)",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/66892509"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/447206924/medium.jpeg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/447206924/large.jpeg",
+          "width": 2048,
+          "height": 1365,
+          "credit": "(c) jirau, some rights reserved (CC BY-SA)",
+          "licence": "cc-by-sa",
+          "source": "https://www.inaturalist.org/photos/447206924"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/17471535/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/17471535/large.jpg",
+          "width": 1536,
+          "height": 2048,
+          "credit": "(c) LJ Moore-McClelland, some rights reserved (CC BY)",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/17471535"
+        }
+      ],
+      "gbifKey": 8208358
+    },
+    "pot-marigold": {
+      "inatId": 75931,
+      "inatName": "Calendula officinalis",
+      "observations": 27314,
+      "wikipedia": "https://en.wikipedia.org/wiki/Calendula officinalis",
+      "photos": [
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/149632383/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/149632383/large.jpg",
+          "width": 800,
+          "height": 800,
+          "credit": "(c) Corin@ 2008, bazı hakları saklıdır (CC BY)",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/149632383"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/7767119/medium.jpeg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/7767119/large.jpeg",
+          "width": 1536,
+          "height": 2048,
+          "credit": "(c) LJ Moore-McClelland, bazı hakları saklıdır (CC BY), yükleyen: LJ Moore-McClelland",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/7767119"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/175864335/medium.jpeg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/175864335/large.jpeg",
+          "width": 1542,
+          "height": 2048,
+          "credit": "no rights reserved",
+          "licence": "cc0",
+          "source": "https://www.inaturalist.org/photos/175864335"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/544495492/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/544495492/large.jpg",
+          "width": 2048,
+          "height": 1536,
+          "credit": "(c) zebedeugalinha, some rights reserved (CC BY)",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/544495492"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/773846200/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/773846200/large.jpg",
+          "width": 2048,
+          "height": 1536,
+          "credit": "(c) zebedeugalinha, some rights reserved (CC BY)",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/773846200"
+        }
+      ],
+      "gbifKey": 5391480
+    },
+    "peppermint": {
+      "inatId": 181525,
+      "inatName": "Mentha × piperita",
+      "observations": 4740,
+      "wikipedia": "https://en.wikipedia.org/wiki/Mentha × piperita",
+      "photos": [
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/721844887/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/721844887/large.jpg",
+          "width": 1536,
+          "height": 2048,
+          "credit": "(c) Rocío Esmeralda Pose, some rights reserved (CC BY)",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/721844887"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/395575223/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/395575223/large.jpg",
+          "width": 1536,
+          "height": 2048,
+          "credit": "(c) Alex Abair, some rights reserved (CC BY)",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/395575223"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/51413484/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/51413484/large.jpg",
+          "width": 1536,
+          "height": 2048,
+          "credit": "(c) sarah caitlin williams, some rights reserved (CC BY)",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/51413484"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/84686580/medium.jpeg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/84686580/large.jpeg",
+          "width": 2048,
+          "height": 1152,
+          "credit": "(c) eugene_fruslov, some rights reserved (CC BY)",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/84686580"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/91410285/medium.jpeg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/91410285/large.jpeg",
+          "width": 1536,
+          "height": 2048,
+          "credit": "(c) Igor Balashov, some rights reserved (CC BY)",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/91410285"
+        }
+      ],
+      "gbifKey": 8707933
+    },
+    "valerian": {
+      "inatId": 56160,
+      "inatName": "Valeriana officinalis",
+      "observations": 40837,
+      "wikipedia": "https://en.wikipedia.org/wiki/Valeriana officinalis",
+      "photos": [
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/293453309/medium.jpeg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/293453309/large.jpeg",
+          "width": 1536,
+          "height": 2048,
+          "credit": "no rights reserved, uploaded by peakaytea",
+          "licence": "cc0",
+          "source": "https://www.inaturalist.org/photos/293453309"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/137057877/medium.jpeg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/137057877/large.jpeg",
+          "width": 2048,
+          "height": 1536,
+          "credit": "no rights reserved",
+          "licence": "cc0",
+          "source": "https://www.inaturalist.org/photos/137057877"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/261618300/medium.jpeg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/261618300/large.jpeg",
+          "width": 2048,
+          "height": 1536,
+          "credit": "(c) Clément Maouche, some rights reserved (CC BY)",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/261618300"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/85792282/medium.jpeg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/85792282/large.jpeg",
+          "width": 1536,
+          "height": 2048,
+          "credit": "no rights reserved",
+          "licence": "cc0",
+          "source": "https://www.inaturalist.org/photos/85792282"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/300848477/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/300848477/large.jpg",
+          "width": 1536,
+          "height": 2048,
+          "credit": "(c) Mary Krieger, some rights reserved (CC BY)",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/300848477"
+        }
+      ],
+      "gbifKey": 2888763
+    },
+    "wild-garlic": {
+      "inatId": 56152,
+      "inatName": "Allium ursinum",
+      "observations": 44435,
+      "wikipedia": "https://en.wikipedia.org/wiki/Allium_ursinum",
+      "photos": [
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/10674/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/10674/large.jpg",
+          "width": 1533,
+          "height": 2048,
+          "credit": "(c) Ulrika, some rights reserved (CC BY)",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/10674"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/10675/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/10675/large.jpg",
+          "width": 2048,
+          "height": 1365,
+          "credit": "(c) Christian Guthier, some rights reserved (CC BY)",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/10675"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/10678/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/10678/large.jpg",
+          "width": 2048,
+          "height": 1808,
+          "credit": "(c) Phil Sellens, some rights reserved (CC BY)",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/10678"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/94559971/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/94559971/large.jpg",
+          "width": 1536,
+          "height": 2048,
+          "credit": "(c) Oleksii Vasyliuk, some rights reserved (CC BY)",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/94559971"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/181830970/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/181830970/large.jpg",
+          "width": 2048,
+          "height": 1536,
+          "credit": "(c) Ane Hos, some rights reserved (CC BY)",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/181830970"
+        }
+      ],
+      "gbifKey": 2857601
+    },
+    "purple-coneflower": {
+      "inatId": 48627,
+      "inatName": "Echinacea purpurea",
+      "observations": 57013,
+      "wikipedia": "https://en.wikipedia.org/wiki/Echinacea_purpurea",
+      "photos": [
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/29556621/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/29556621/large.jpg",
+          "width": 1536,
+          "height": 2048,
+          "credit": "(c) Sandy Wolkenberg, some rights reserved (CC BY), uploaded by Sandy Wolkenberg",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/29556621"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/112531883/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/112531883/large.jpg",
+          "width": 2048,
+          "height": 1362,
+          "credit": "(c) James St. John, some rights reserved (CC BY)",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/112531883"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/154207793/medium.jpeg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/154207793/large.jpeg",
+          "width": 2048,
+          "height": 1150,
+          "credit": "no rights reserved",
+          "licence": "cc0",
+          "source": "https://www.inaturalist.org/photos/154207793"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/21227754/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/21227754/large.jpg",
+          "width": 1536,
+          "height": 2048,
+          "credit": "no rights reserved",
+          "licence": "cc0",
+          "source": "https://www.inaturalist.org/photos/21227754"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/551627610/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/551627610/large.jpg",
+          "width": 1536,
+          "height": 2048,
+          "credit": "no rights reserved",
+          "licence": "cc0",
+          "source": "https://www.inaturalist.org/photos/551627610"
+        }
+      ],
+      "gbifKey": 3150935
+    },
+    "ginger": {
+      "inatId": 122971,
+      "inatName": "Zingiber officinale",
+      "observations": 2463,
+      "wikipedia": "https://en.wikipedia.org/wiki/Zingiber officinale",
+      "photos": [
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/13363718/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/13363718/large.jpg",
+          "width": 1530,
+          "height": 2048,
+          "credit": "(c) Greg III Espera, some rights reserved (CC BY), uploaded by Greg III Espera",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/13363718"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/561871781/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/561871781/large.jpg",
+          "width": 1600,
+          "height": 720,
+          "credit": "(c) white_cheeked_barbet, some rights reserved (CC BY)",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/561871781"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/230935597/medium.jpeg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/230935597/large.jpeg",
+          "width": 2048,
+          "height": 1536,
+          "credit": "(c) ritirene, some rights reserved (CC BY)",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/230935597"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/240365332/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/240365332/large.jpg",
+          "width": 1152,
+          "height": 2048,
+          "credit": "(c) Margaret Burger, some rights reserved (CC BY-SA)",
+          "licence": "cc-by-sa",
+          "source": "https://www.inaturalist.org/photos/240365332"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/601335438/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/601335438/large.jpg",
+          "width": 1536,
+          "height": 2048,
+          "credit": "(c) Diogo Luiz, some rights reserved (CC BY)",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/601335438"
+        }
+      ],
+      "gbifKey": 2757280
+    },
+    "turmeric": {
+      "inatId": 119386,
+      "inatName": "Curcuma longa",
+      "observations": 4018,
+      "wikipedia": "https://en.wikipedia.org/wiki/Curcuma longa",
+      "photos": [
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/117395509/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/117395509/large.jpg",
+          "width": 2048,
+          "height": 1536,
+          "credit": "(c) Manojk, some rights reserved (CC BY-SA)",
+          "licence": "cc-by-sa",
+          "source": "https://www.inaturalist.org/photos/117395509"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/117395508/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/117395508/large.jpg",
+          "width": 2048,
+          "height": 1536,
+          "credit": "(c) Ji-Elle, some rights reserved (CC BY-SA)",
+          "licence": "cc-by-sa",
+          "source": "https://www.inaturalist.org/photos/117395508"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/117395511/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/117395511/large.jpg",
+          "width": 2048,
+          "height": 1536,
+          "credit": "(c) Vaikoovery, some rights reserved (CC BY)",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/117395511"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/215414225/medium.jpeg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/215414225/large.jpeg",
+          "width": 2048,
+          "height": 921,
+          "credit": "no rights reserved",
+          "licence": "cc0",
+          "source": "https://www.inaturalist.org/photos/215414225"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/525104058/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/525104058/large.jpg",
+          "width": 2048,
+          "height": 1357,
+          "credit": "(c) chiragmunje, some rights reserved (CC BY)",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/525104058"
+        }
+      ],
+      "gbifKey": 2757624
+    },
+    "hawthorn": {
+      "inatId": 51147,
+      "inatName": "Crataegus monogyna",
+      "observations": 113557,
+      "wikipedia": "https://en.wikipedia.org/wiki/Crataegus monogyna",
+      "photos": [
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/169763327/medium.jpeg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/169763327/large.jpeg",
+          "width": 1769,
+          "height": 1184,
+          "credit": "no rights reserved, uploaded by Mirela",
+          "licence": "cc0",
+          "source": "https://www.inaturalist.org/photos/169763327"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/269307084/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/269307084/large.jpg",
+          "width": 1280,
+          "height": 1280,
+          "credit": "(c) Hladac, some rights reserved (CC BY-SA)",
+          "licence": "cc-by-sa",
+          "source": "https://www.inaturalist.org/photos/269307084"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/1182225/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/1182225/large.jpg",
+          "width": 2048,
+          "height": 1536,
+          "credit": "(c) Jon Sullivan, some rights reserved (CC BY)",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/1182225"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/157934231/medium.jpeg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/157934231/large.jpeg",
+          "width": 2048,
+          "height": 1365,
+          "credit": "no rights reserved",
+          "licence": "cc0",
+          "source": "https://www.inaturalist.org/photos/157934231"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/490705239/medium.jpeg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/490705239/large.jpeg",
+          "width": 2048,
+          "height": 1536,
+          "credit": "(c) Duarte Frade, some rights reserved (CC BY)",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/490705239"
+        }
+      ],
+      "gbifKey": 9220780
+    },
+    "lemon-balm": {
+      "inatId": 59901,
+      "inatName": "Melissa officinalis",
+      "observations": 28337,
+      "wikipedia": "https://en.wikipedia.org/wiki/Melissa officinalis",
+      "photos": [
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/115806500/medium.jpeg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/115806500/large.jpeg",
+          "width": 2048,
+          "height": 1366,
+          "credit": "(c) Eleftherios Katsillis, some rights reserved (CC BY), uploaded by Eleftherios Katsillis",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/115806500"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/14700785/medium.jpeg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/14700785/large.jpeg",
+          "width": 1536,
+          "height": 2048,
+          "credit": "(c) Brodie Cass Talbott, some rights reserved (CC BY)",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/14700785"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/358797207/medium.jpeg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/358797207/large.jpeg",
+          "width": 2048,
+          "height": 1536,
+          "credit": "(c) Pere Barnola, some rights reserved (CC BY-SA)",
+          "licence": "cc-by-sa",
+          "source": "https://www.inaturalist.org/photos/358797207"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/116439668/medium.jpeg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/116439668/large.jpeg",
+          "width": 2048,
+          "height": 1152,
+          "credit": "(c) Gavin Slater, some rights reserved (CC BY)",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/116439668"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/115806373/medium.jpeg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/115806373/large.jpeg",
+          "width": 2048,
+          "height": 1366,
+          "credit": "(c) Eleftherios Katsillis, some rights reserved (CC BY)",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/115806373"
+        }
+      ],
+      "gbifKey": 5341501
+    },
+    "reishi": {
+      "inatId": 125932,
+      "inatName": "Ganoderma lucidum",
+      "observations": 4590,
+      "wikipedia": "https://en.wikipedia.org/wiki/Ganoderma lucidum",
+      "photos": [
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/33544632/medium.jpeg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/33544632/large.jpeg",
+          "width": 2048,
+          "height": 1536,
+          "credit": "(c) Ilya Filippov, some rights reserved (CC BY), uploaded by Ilya Filippov",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/33544632"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/166792593/medium.jpeg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/166792593/large.jpeg",
+          "width": 1536,
+          "height": 2048,
+          "credit": "(c) Elena_Sherehora, some rights reserved (CC BY)",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/166792593"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/142856739/medium.jpeg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/142856739/large.jpeg",
+          "width": 2048,
+          "height": 1536,
+          "credit": "(c) Tatiana Strus, some rights reserved (CC BY)",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/142856739"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/87540906/medium.jpeg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/87540906/large.jpeg",
+          "width": 1536,
+          "height": 2048,
+          "credit": "(c) Tatiana Strus, some rights reserved (CC BY)",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/87540906"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/40317453/medium.jpeg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/40317453/large.jpeg",
+          "width": 1929,
+          "height": 2048,
+          "credit": "(c) Chael Thomas, some rights reserved (CC BY-SA)",
+          "licence": "cc-by-sa",
+          "source": "https://www.inaturalist.org/photos/40317453"
+        }
+      ],
+      "gbifKey": 2549730
+    },
+    "lions-mane": {
+      "inatId": 49158,
+      "inatName": "Hericium erinaceus",
+      "observations": 15166,
+      "wikipedia": "https://en.wikipedia.org/wiki/Hericium erinaceus",
+      "photos": [
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/13419525/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/13419525/large.jpg",
+          "width": 2048,
+          "height": 2048,
+          "credit": "(c) Katja Schulz, some rights reserved (CC BY)",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/13419525"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/7018622/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/7018622/large.jpg",
+          "width": 800,
+          "height": 533,
+          "credit": "(c) Davide Puddu, some rights reserved (CC BY), uploaded by Davide Puddu",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/7018622"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/5885301/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/5885301/large.jpg",
+          "width": 2048,
+          "height": 1536,
+          "credit": "(c) Katja Schulz, some rights reserved (CC BY)",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/5885301"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/5466254/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/5466254/large.jpg",
+          "width": 2048,
+          "height": 1942,
+          "credit": "(c) Katya, some rights reserved (CC BY)",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/5466254"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/348556109/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/348556109/large.jpg",
+          "width": 1536,
+          "height": 2048,
+          "credit": "(c) Owen VanAntwerpen, some rights reserved (CC BY-SA)",
+          "licence": "cc-by-sa",
+          "source": "https://www.inaturalist.org/photos/348556109"
+        }
+      ],
+      "gbifKey": 5248508
+    },
+    "turkey-tail": {
+      "inatId": 54134,
+      "inatName": "Trametes versicolor",
+      "observations": 213850,
+      "wikipedia": "https://en.wikipedia.org/wiki/Trametes versicolor",
+      "photos": [
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/160331738/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/160331738/large.jpg",
+          "width": 1562,
+          "height": 2048,
+          "credit": "(c) Christine Young, some rights reserved (CC BY), uploaded by Christine Young",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/160331738"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/27005174/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/27005174/large.jpg",
+          "width": 1641,
+          "height": 1757,
+          "credit": "no rights reserved, uploaded by Ken Kneidel",
+          "licence": "cc0",
+          "source": "https://www.inaturalist.org/photos/27005174"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/160332042/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/160332042/large.jpg",
+          "width": 2048,
+          "height": 1239,
+          "credit": "(c) Christine Young, some rights reserved (CC BY), uploaded by Christine Young",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/160332042"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/34077564/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/34077564/large.jpg",
+          "width": 1536,
+          "height": 2048,
+          "credit": "(c) Juli Mallett, some rights reserved (CC BY), uploaded by Juli Mallett",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/34077564"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/160331521/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/160331521/large.jpg",
+          "width": 2048,
+          "height": 1365,
+          "credit": "(c) Christine Young, some rights reserved (CC BY), uploaded by Christine Young",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/160331521"
+        }
+      ],
+      "gbifKey": 2548311
+    },
+    "chaga": {
+      "inatId": 127021,
+      "inatName": "Inonotus obliquus",
+      "observations": 11642,
+      "wikipedia": "https://en.wikipedia.org/wiki/Inonotus obliquus",
+      "photos": [
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/26620566/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/26620566/large.jpg",
+          "width": 1536,
+          "height": 2048,
+          "credit": "no rights reserved",
+          "licence": "cc0",
+          "source": "https://www.inaturalist.org/photos/26620566"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/33565533/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/33565533/large.jpg",
+          "width": 1536,
+          "height": 2048,
+          "credit": "(c) Matt Bowser, some rights reserved (CC BY)",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/33565533"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/186052268/medium.jpeg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/186052268/large.jpeg",
+          "width": 1536,
+          "height": 2048,
+          "credit": "(c) Chris Widmaier, some rights reserved (CC BY)",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/186052268"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/563689011/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/563689011/large.jpg",
+          "width": 2048,
+          "height": 1683,
+          "credit": "no rights reserved",
+          "licence": "cc0",
+          "source": "https://www.inaturalist.org/photos/563689011"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/440821254/medium.jpeg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/440821254/large.jpeg",
+          "width": 1536,
+          "height": 2048,
+          "credit": "(c) Roman A. Lagazyuk (Роман А. Лагазюк), some rights reserved (CC BY)",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/440821254"
+        }
+      ],
+      "gbifKey": 2521089
+    },
+    "shiitake": {
+      "inatId": 123351,
+      "inatName": "Lentinula edodes",
+      "observations": 1545,
+      "wikipedia": "https://en.wikipedia.org/wiki/Lentinula edodes",
+      "photos": [
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/63629337/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/63629337/large.jpg",
+          "width": 1536,
+          "height": 2048,
+          "credit": "(c) Scott Morris, some rights reserved (CC BY), uploaded by Scott Morris",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/63629337"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/263782428/medium.jpeg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/263782428/large.jpeg",
+          "width": 2048,
+          "height": 1536,
+          "credit": "(c) MUNENORI YAMAKAWA, some rights reserved (CC BY)",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/263782428"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/197797714/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/197797714/large.jpg",
+          "width": 1152,
+          "height": 2048,
+          "credit": "(c) Atsushi Nakajima, some rights reserved (CC BY)",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/197797714"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/720390706/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/720390706/large.jpg",
+          "width": 1542,
+          "height": 2048,
+          "credit": "(c) Atsushi Nakajima, some rights reserved (CC BY)",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/720390706"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/239089477/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/239089477/large.jpg",
+          "width": 1152,
+          "height": 2048,
+          "credit": "(c) Atsushi Nakajima, some rights reserved (CC BY)",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/239089477"
+        }
+      ],
+      "gbifKey": 2537743
+    },
+    "maitake": {
+      "inatId": 53714,
+      "inatName": "Grifola frondosa",
+      "observations": 20015,
+      "wikipedia": "https://en.wikipedia.org/wiki/Grifola frondosa",
+      "photos": [
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/7027079/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/7027079/large.jpg",
+          "width": 800,
+          "height": 533,
+          "credit": "(c) Davide Puddu, some rights reserved (CC BY), uploaded by Davide Puddu",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/7027079"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/99085994/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/99085994/large.jpg",
+          "width": 2048,
+          "height": 1921,
+          "credit": "no rights reserved, uploaded by Bethany Teigen",
+          "licence": "cc0",
+          "source": "https://www.inaturalist.org/photos/99085994"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/161093491/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/161093491/large.jpg",
+          "width": 2048,
+          "height": 1536,
+          "credit": "no rights reserved",
+          "licence": "cc0",
+          "source": "https://www.inaturalist.org/photos/161093491"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/51841183/medium.jpeg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/51841183/large.jpeg",
+          "width": 2048,
+          "height": 2048,
+          "credit": "(c) Mark Apgar, some rights reserved (CC BY)",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/51841183"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/100685845/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/100685845/large.jpg",
+          "width": 1536,
+          "height": 2048,
+          "credit": "(c) Annie Weissman, some rights reserved (CC BY)",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/100685845"
+        }
+      ],
+      "gbifKey": 2540800
+    },
+    "scarlet-caterpillar-club": {
+      "inatId": 119118,
+      "inatName": "Cordyceps militaris",
+      "observations": 3531,
+      "wikipedia": "https://en.wikipedia.org/wiki/Cordyceps militaris",
+      "photos": [
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/54239/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/54239/large.jpg",
+          "width": 400,
+          "height": 400,
+          "credit": "(c) Jason Hollinger, some rights reserved (CC BY)",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/54239"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/54240/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/54240/large.jpg",
+          "width": 750,
+          "height": 600,
+          "credit": "(c) Jason Hollinger, some rights reserved (CC BY)",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/54240"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/56322174/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/56322174/large.jpg",
+          "width": 2046,
+          "height": 1362,
+          "credit": "(c) Enrico Tomschke, some rights reserved (CC BY), uploaded by Enrico Tomschke",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/56322174"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/105217331/medium.jpeg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/105217331/large.jpeg",
+          "width": 1536,
+          "height": 2048,
+          "credit": "(c) Mandy Hackney, some rights reserved (CC BY)",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/105217331"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/588559986/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/588559986/large.jpg",
+          "width": 1575,
+          "height": 2000,
+          "credit": "(c) Gilles San Martin, some rights reserved (CC BY-SA)",
+          "licence": "cc-by-sa",
+          "source": "https://www.inaturalist.org/photos/588559986"
+        }
+      ],
+      "gbifKey": 7567077
+    },
+    "oyster-mushroom": {
+      "inatId": 48494,
+      "inatName": "Pleurotus ostreatus",
+      "observations": 48193,
+      "wikipedia": "https://en.wikipedia.org/wiki/Pleurotus ostreatus",
+      "photos": [
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/34047624/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/34047624/large.jpg",
+          "width": 1536,
+          "height": 2048,
+          "credit": "(c) Katja Schulz, some rights reserved (CC BY)",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/34047624"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/7573196/medium.jpeg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/7573196/large.jpeg",
+          "width": 2048,
+          "height": 1152,
+          "credit": "no rights reserved",
+          "licence": "cc0",
+          "source": "https://www.inaturalist.org/photos/7573196"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/24549391/medium.jpeg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/24549391/large.jpeg",
+          "width": 1024,
+          "height": 768,
+          "credit": "(c) pinonbistro, some rights reserved (CC BY-SA)",
+          "licence": "cc-by-sa",
+          "source": "https://www.inaturalist.org/photos/24549391"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/71094320/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/71094320/large.jpg",
+          "width": 1536,
+          "height": 2048,
+          "credit": "no rights reserved",
+          "licence": "cc0",
+          "source": "https://www.inaturalist.org/photos/71094320"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/58295336/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/58295336/large.jpg",
+          "width": 1536,
+          "height": 2048,
+          "credit": "(c) Tamberly Conway, some rights reserved (CC BY)",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/58295336"
+        }
+      ],
+      "gbifKey": 2526530
+    },
+    "gotu-kola": {
+      "inatId": 160294,
+      "inatName": "Centella asiatica",
+      "observations": 11442,
+      "wikipedia": "https://en.wikipedia.org/wiki/Centella asiatica",
+      "photos": [
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/60949630/medium.jpeg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/60949630/large.jpeg",
+          "width": 2048,
+          "height": 1536,
+          "credit": "no rights reserved, uploaded by 葉子",
+          "licence": "cc0",
+          "source": "https://www.inaturalist.org/photos/60949630"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/68656681/medium.jpeg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/68656681/large.jpeg",
+          "width": 2048,
+          "height": 1536,
+          "credit": "no rights reserved, uploaded by 葉子",
+          "licence": "cc0",
+          "source": "https://www.inaturalist.org/photos/68656681"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/492087257/medium.jpeg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/492087257/large.jpeg",
+          "width": 2048,
+          "height": 1536,
+          "credit": "(c) Scott W. Gavins, some rights reserved (CC BY), uploaded by Scott W. Gavins",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/492087257"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/402466229/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/402466229/large.jpg",
+          "width": 2048,
+          "height": 1536,
+          "credit": "(c) Dave Richardson, some rights reserved (CC BY)",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/402466229"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/591064867/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/591064867/large.jpg",
+          "width": 1536,
+          "height": 2048,
+          "credit": "(c) Matt Berger, some rights reserved (CC BY)",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/591064867"
+        }
+      ],
+      "gbifKey": 3034128
+    },
+    "fish-mint": {
+      "inatId": 157642,
+      "inatName": "Houttuynia cordata",
+      "observations": 13311,
+      "wikipedia": "http://en.wikipedia.org/wiki/Houttuynia_cordata",
+      "photos": [
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/48161522/medium.jpeg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/48161522/large.jpeg",
+          "width": 1536,
+          "height": 2048,
+          "credit": "no rights reserved, uploaded by 葉子",
+          "licence": "cc0",
+          "source": "https://www.inaturalist.org/photos/48161522"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/48161500/medium.jpeg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/48161500/large.jpeg",
+          "width": 2048,
+          "height": 1536,
+          "credit": "no rights reserved, uploaded by 葉子",
+          "licence": "cc0",
+          "source": "https://www.inaturalist.org/photos/48161500"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/47829123/medium.jpeg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/47829123/large.jpeg",
+          "width": 1536,
+          "height": 2048,
+          "credit": "(c) Jacek Pietruszewski, some rights reserved (CC BY)",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/47829123"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/262525087/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/262525087/large.jpg",
+          "width": 750,
+          "height": 1000,
+          "credit": "(c) Stephen Thorpe, some rights reserved (CC BY)",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/262525087"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/402242272/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/402242272/large.jpg",
+          "width": 2048,
+          "height": 1516,
+          "credit": "(c) Jiao Sun (孙娇), some rights reserved (CC BY)",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/402242272"
+        }
+      ],
+      "gbifKey": 5384931
+    },
+    "perilla": {
+      "inatId": 119136,
+      "inatName": "Perilla frutescens",
+      "observations": 28369,
+      "wikipedia": "https://en.wikipedia.org/wiki/Perilla frutescens",
+      "photos": [
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/181344345/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/181344345/large.jpg",
+          "width": 2048,
+          "height": 1371,
+          "credit": "(c) Douglas Goldman, some rights reserved (CC BY-SA), uploaded by Douglas Goldman",
+          "licence": "cc-by-sa",
+          "source": "https://www.inaturalist.org/photos/181344345"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/172447712/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/172447712/large.jpg",
+          "width": 2048,
+          "height": 1536,
+          "credit": "(c) Katja Schulz, some rights reserved (CC BY)",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/172447712"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/349759555/medium.jpeg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/349759555/large.jpeg",
+          "width": 1536,
+          "height": 2048,
+          "credit": "(c) Andrew Conboy, some rights reserved (CC BY)",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/349759555"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/153779760/medium.jpeg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/153779760/large.jpeg",
+          "width": 1536,
+          "height": 2048,
+          "credit": "no rights reserved",
+          "licence": "cc0",
+          "source": "https://www.inaturalist.org/photos/153779760"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/62528107/medium.jpeg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/62528107/large.jpeg",
+          "width": 1536,
+          "height": 2048,
+          "credit": "(c) Katja Schulz, some rights reserved (CC BY)",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/62528107"
+        }
+      ],
+      "gbifKey": 5341394
+    },
+    "lemongrass": {
+      "inatId": 123728,
+      "inatName": "Cymbopogon citratus",
+      "observations": 10347,
+      "wikipedia": "https://en.wikipedia.org/wiki/Cymbopogon citratus",
+      "photos": [
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/30996262/medium.jpeg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/30996262/large.jpeg",
+          "width": 1600,
+          "height": 1200,
+          "credit": "(c) Sam Kieschnick, some rights reserved (CC BY)",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/30996262"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/202250259/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/202250259/large.jpg",
+          "width": 1536,
+          "height": 2048,
+          "credit": "(c) Agnes, some rights reserved (CC BY)",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/202250259"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/424748091/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/424748091/large.jpg",
+          "width": 1542,
+          "height": 2048,
+          "credit": "(c) Sagnik Dutta Roy, some rights reserved (CC BY)",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/424748091"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/147892204/medium.jpeg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/147892204/large.jpeg",
+          "width": 1536,
+          "height": 2048,
+          "credit": "(c) Sunday Berlioz KAKPO, some rights reserved (CC BY)",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/147892204"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/330173882/medium.jpeg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/330173882/large.jpeg",
+          "width": 2048,
+          "height": 1152,
+          "credit": "(c) Tarun Meena, some rights reserved (CC BY)",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/330173882"
+        }
+      ],
+      "gbifKey": 2705275
+    },
+    "stinking-passionflower": {
+      "inatId": 51448,
+      "inatName": "Passiflora foetida",
+      "observations": 7107,
+      "wikipedia": "https://en.wikipedia.org/wiki/Passiflora foetida",
+      "photos": [
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/329153650/medium.jpeg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/329153650/large.jpeg",
+          "width": 2048,
+          "height": 1536,
+          "credit": "no rights reserved, uploaded by 葉子",
+          "licence": "cc0",
+          "source": "https://www.inaturalist.org/photos/329153650"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/265643825/medium.jpeg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/265643825/large.jpeg",
+          "width": 1620,
+          "height": 1080,
+          "credit": "(c) Joey Santore, some rights reserved (CC BY), uploaded by Joey Santore",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/265643825"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/329153645/medium.jpeg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/329153645/large.jpeg",
+          "width": 2048,
+          "height": 1536,
+          "credit": "no rights reserved, uploaded by 葉子",
+          "licence": "cc0",
+          "source": "https://www.inaturalist.org/photos/329153645"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/60638686/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/60638686/large.jpg",
+          "width": 1153,
+          "height": 2048,
+          "credit": "no rights reserved",
+          "licence": "cc0",
+          "source": "https://www.inaturalist.org/photos/60638686"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/102124507/medium.jpeg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/102124507/large.jpeg",
+          "width": 2048,
+          "height": 1735,
+          "credit": "(c) Francisco Farriols Sarabia, some rights reserved (CC BY)",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/102124507"
+        }
+      ],
+      "gbifKey": 2874211
+    },
+    "sacred-lotus": {
+      "inatId": 82814,
+      "inatName": "Nelumbo nucifera",
+      "observations": 13573,
+      "wikipedia": "https://en.wikipedia.org/wiki/Nelumbo nucifera",
+      "photos": [
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/145129428/medium.jpeg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/145129428/large.jpeg",
+          "width": 2048,
+          "height": 1356,
+          "credit": "(c) Surabhi Srivastava, some rights reserved (CC BY), uploaded by Surabhi Srivastava",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/145129428"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/375194125/medium.jpeg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/375194125/large.jpeg",
+          "width": 2048,
+          "height": 1365,
+          "credit": "(c) Alen Alex Pathisseril, some rights reserved (CC BY), uploaded by Alen Alex Pathisseril",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/375194125"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/27340324/medium.jpeg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/27340324/large.jpeg",
+          "width": 2048,
+          "height": 1536,
+          "credit": "(c) Ong Jyh Seng, some rights reserved (CC BY-SA), uploaded by Ong Jyh Seng",
+          "licence": "cc-by-sa",
+          "source": "https://www.inaturalist.org/photos/27340324"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/317666647/medium.jpeg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/317666647/large.jpeg",
+          "width": 2048,
+          "height": 1365,
+          "credit": "(c) WATANABE Hitoshi 渡辺仁, some rights reserved (CC BY), uploaded by WATANABE Hitoshi 渡辺仁",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/317666647"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/610788907/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/610788907/large.jpg",
+          "width": 2048,
+          "height": 1536,
+          "credit": "(c) Adrien Jailloux, some rights reserved (CC BY)",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/610788907"
+        }
+      ],
+      "gbifKey": 2882449
+    },
+    "sensitive-plant": {
+      "inatId": 51921,
+      "inatName": "Mimosa pudica",
+      "observations": 36563,
+      "wikipedia": "https://en.wikipedia.org/wiki/Mimosa pudica",
+      "photos": [
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/58693887/medium.jpeg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/58693887/large.jpeg",
+          "width": 2048,
+          "height": 1536,
+          "credit": "no rights reserved, uploaded by 葉子",
+          "licence": "cc0",
+          "source": "https://www.inaturalist.org/photos/58693887"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/169988800/medium.jpeg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/169988800/large.jpeg",
+          "width": 2048,
+          "height": 1365,
+          "credit": "(c) Ricard Busquets Reverte, some rights reserved (CC BY), uploaded by Ricard Busquets Reverte",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/169988800"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/62914770/medium.jpeg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/62914770/large.jpeg",
+          "width": 1365,
+          "height": 2048,
+          "credit": "(c) chiuluan, some rights reserved (CC BY)",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/62914770"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/5930072/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/5930072/large.jpg",
+          "width": 1333,
+          "height": 750,
+          "credit": "no rights reserved",
+          "licence": "cc0",
+          "source": "https://www.inaturalist.org/photos/5930072"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/61468824/medium.jpeg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/61468824/large.jpeg",
+          "width": 2048,
+          "height": 1536,
+          "credit": "(c) Daniel Cahen, some rights reserved (CC BY)",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/61468824"
+        }
+      ],
+      "gbifKey": 2969284
+    },
+    "coral-tree": {
+      "inatId": 139168,
+      "inatName": "Erythrina variegata",
+      "observations": 3297,
+      "wikipedia": "https://en.wikipedia.org/wiki/Erythrina variegata",
+      "photos": [
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/123150897/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/123150897/large.jpg",
+          "width": 1501,
+          "height": 2048,
+          "credit": "(c) Seema Merchant, some rights reserved (CC BY), uploaded by Seema Merchant",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/123150897"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/628299968/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/628299968/large.jpg",
+          "width": 1542,
+          "height": 2048,
+          "credit": "(c) T R Shankar Raman, some rights reserved (CC BY)",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/628299968"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/170612666/medium.jpeg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/170612666/large.jpeg",
+          "width": 1536,
+          "height": 2048,
+          "credit": "(c) ONG SOS Biodiversity, some rights reserved (CC BY)",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/170612666"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/34933964/medium.jpeg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/34933964/large.jpeg",
+          "width": 1152,
+          "height": 2048,
+          "credit": "(c) Cheng-Te Hsu, some rights reserved (CC BY)",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/34933964"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/359680104/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/359680104/large.jpg",
+          "width": 2048,
+          "height": 1365,
+          "credit": "(c) Dinesh Valke, some rights reserved (CC BY-SA)",
+          "licence": "cc-by-sa",
+          "source": "https://www.inaturalist.org/photos/359680104"
+        }
+      ],
+      "gbifKey": 5349581
+    },
+    "bitter-melon": {
+      "inatId": 61369,
+      "inatName": "Momordica charantia",
+      "observations": 32161,
+      "wikipedia": "https://en.wikipedia.org/wiki/Momordica charantia",
+      "photos": [
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/370639138/medium.jpeg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/370639138/large.jpeg",
+          "width": 1536,
+          "height": 2048,
+          "credit": "no rights reserved, uploaded by Sham dattatray chavhan",
+          "licence": "cc0",
+          "source": "https://www.inaturalist.org/photos/370639138"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/641814662/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/641814662/large.jpg",
+          "width": 1536,
+          "height": 2048,
+          "credit": "(c) Thomas Mesaglio, some rights reserved (CC BY), uploaded by Thomas Mesaglio",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/641814662"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/45184981/medium.jpeg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/45184981/large.jpeg",
+          "width": 774,
+          "height": 1032,
+          "credit": "(c) John P Friel, some rights reserved (CC BY)",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/45184981"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/228775205/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/228775205/large.jpg",
+          "width": 1536,
+          "height": 2048,
+          "credit": "no rights reserved",
+          "licence": "cc0",
+          "source": "https://www.inaturalist.org/photos/228775205"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/158373112/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/158373112/large.jpg",
+          "width": 1353,
+          "height": 2048,
+          "credit": "no rights reserved",
+          "licence": "cc0",
+          "source": "https://www.inaturalist.org/photos/158373112"
+        }
+      ],
+      "gbifKey": 2874581
+    },
+    "guava": {
+      "inatId": 62859,
+      "inatName": "Psidium guajava",
+      "observations": 30104,
+      "wikipedia": "https://en.wikipedia.org/wiki/Psidium guajava",
+      "photos": [
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/751951189/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/751951189/large.jpg",
+          "width": 1361,
+          "height": 2048,
+          "credit": "(c) John Parrotta, some rights reserved (CC BY)",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/751951189"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/259834166/medium.jpeg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/259834166/large.jpeg",
+          "width": 1929,
+          "height": 1929,
+          "credit": "(c) Daniel Dias, some rights reserved (CC BY-SA), uploaded by Daniel Dias",
+          "licence": "cc-by-sa",
+          "source": "https://www.inaturalist.org/photos/259834166"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/122561414/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/122561414/large.jpg",
+          "width": 2048,
+          "height": 1536,
+          "credit": "no rights reserved",
+          "licence": "cc0",
+          "source": "https://www.inaturalist.org/photos/122561414"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/215472028/medium.jpeg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/215472028/large.jpeg",
+          "width": 1536,
+          "height": 2048,
+          "credit": "(c) Juan Antonino Sandoval, some rights reserved (CC BY)",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/215472028"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/352985914/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/352985914/large.jpg",
+          "width": 2048,
+          "height": 1365,
+          "credit": "(c) Aitor, some rights reserved (CC BY)",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/352985914"
+        }
+      ],
+      "gbifKey": 5420380
+    },
+    "andrographis": {
+      "inatId": 143423,
+      "inatName": "Andrographis paniculata",
+      "observations": 1956,
+      "wikipedia": "https://en.wikipedia.org/wiki/Andrographis paniculata",
+      "photos": [
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/53707556/medium.jpeg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/53707556/large.jpeg",
+          "width": 2048,
+          "height": 1536,
+          "credit": "no rights reserved, uploaded by 葉子",
+          "licence": "cc0",
+          "source": "https://www.inaturalist.org/photos/53707556"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/53707558/medium.jpeg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/53707558/large.jpeg",
+          "width": 2048,
+          "height": 1536,
+          "credit": "no rights reserved, uploaded by 葉子",
+          "licence": "cc0",
+          "source": "https://www.inaturalist.org/photos/53707558"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/53707559/medium.jpeg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/53707559/large.jpeg",
+          "width": 1536,
+          "height": 2048,
+          "credit": "no rights reserved, uploaded by 葉子",
+          "licence": "cc0",
+          "source": "https://www.inaturalist.org/photos/53707559"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/249339890/medium.jpeg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/249339890/large.jpeg",
+          "width": 2048,
+          "height": 2048,
+          "credit": "(c) pbsg, some rights reserved (CC BY)",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/249339890"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/283701817/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/283701817/large.jpg",
+          "width": 1536,
+          "height": 2048,
+          "credit": "no rights reserved",
+          "licence": "cc0",
+          "source": "https://www.inaturalist.org/photos/283701817"
+        }
+      ],
+      "gbifKey": 3173178
+    },
+    "holy-basil": {
+      "inatId": 181060,
+      "inatName": "Ocimum tenuiflorum",
+      "observations": 6771,
+      "wikipedia": "https://en.wikipedia.org/wiki/Ocimum tenuiflorum",
+      "photos": [
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/23831373/medium.jpeg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/23831373/large.jpeg",
+          "width": 2048,
+          "height": 1536,
+          "credit": "(c) Martin Purdy, some rights reserved (CC BY)",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/23831373"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/696935834/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/696935834/large.jpg",
+          "width": 2048,
+          "height": 1152,
+          "credit": "(c) Thomas Gyselinck, some rights reserved (CC BY)",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/696935834"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/103330983/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/103330983/large.jpg",
+          "width": 1536,
+          "height": 2048,
+          "credit": "(c) Swarochi Tathagath, some rights reserved (CC BY)",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/103330983"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/94096642/medium.jpeg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/94096642/large.jpeg",
+          "width": 968,
+          "height": 2048,
+          "credit": "(c) Sandipan Das, some rights reserved (CC BY)",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/94096642"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/99026319/medium.jpeg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/99026319/large.jpeg",
+          "width": 1536,
+          "height": 2048,
+          "credit": "(c) Navaneeth Sini George, some rights reserved (CC BY)",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/99026319"
+        }
+      ],
+      "gbifKey": 2927100
+    },
+    "java-tea": {
+      "inatId": 185264,
+      "inatName": "Orthosiphon aristatus",
+      "observations": 3479,
+      "wikipedia": "https://en.wikipedia.org/wiki/Orthosiphon aristatus",
+      "photos": [
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/449692480/medium.jpeg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/449692480/large.jpeg",
+          "width": 1537,
+          "height": 2048,
+          "credit": "(c) Ram Dayal Vaishnav, some rights reserved (CC BY)",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/449692480"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/150968301/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/150968301/large.jpg",
+          "width": 2048,
+          "height": 1365,
+          "credit": "no rights reserved",
+          "licence": "cc0",
+          "source": "https://www.inaturalist.org/photos/150968301"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/90421827/medium.jpeg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/90421827/large.jpeg",
+          "width": 1152,
+          "height": 2048,
+          "credit": "(c) Bala Subramanian, some rights reserved (CC BY-SA)",
+          "licence": "cc-by-sa",
+          "source": "https://www.inaturalist.org/photos/90421827"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/443846715/medium.jpeg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/443846715/large.jpeg",
+          "width": 1536,
+          "height": 2048,
+          "credit": "(c) Mark Calway, some rights reserved (CC BY)",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/443846715"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/278977093/medium.jpeg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/278977093/large.jpeg",
+          "width": 2048,
+          "height": 2007,
+          "credit": "(c) renjus box, some rights reserved (CC BY)",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/278977093"
+        }
+      ],
+      "gbifKey": 7308026
+    },
+    "vietnamese-coriander": {
+      "inatId": 361865,
+      "inatName": "Persicaria odorata",
+      "observations": 441,
+      "wikipedia": "https://en.wikipedia.org/wiki/Persicaria odorata",
+      "photos": [
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/11292763/medium.jpeg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/11292763/large.jpeg",
+          "width": 2048,
+          "height": 1536,
+          "credit": "(c) Lek Khauv, some rights reserved (CC BY), uploaded by Lek Khauv",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/11292763"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/29749548/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/29749548/large.jpg",
+          "width": 1549,
+          "height": 2048,
+          "credit": "no rights reserved, uploaded by Peter de Lange",
+          "licence": "cc0",
+          "source": "https://www.inaturalist.org/photos/29749548"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/29716814/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/29716814/large.jpg",
+          "width": 1536,
+          "height": 2048,
+          "credit": "no rights reserved, uploaded by Peter de Lange",
+          "licence": "cc0",
+          "source": "https://www.inaturalist.org/photos/29716814"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/29749482/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/29749482/large.jpg",
+          "width": 1682,
+          "height": 2048,
+          "credit": "no rights reserved, uploaded by Peter de Lange",
+          "licence": "cc0",
+          "source": "https://www.inaturalist.org/photos/29749482"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/734355019/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/734355019/large.jpg",
+          "width": 2048,
+          "height": 1365,
+          "credit": "(c) WATANABE Hitoshi 渡辺仁, some rights reserved (CC BY)",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/734355019"
+        }
+      ],
+      "gbifKey": 4033932
+    },
+    "mugwort": {
+      "inatId": 52856,
+      "inatName": "Artemisia vulgaris",
+      "observations": 159919,
+      "wikipedia": "https://en.wikipedia.org/wiki/Artemisia vulgaris",
+      "photos": [
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/93890709/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/93890709/large.jpg",
+          "width": 1536,
+          "height": 2048,
+          "credit": "no rights reserved, uploaded by Adam Kranz",
+          "licence": "cc0",
+          "source": "https://www.inaturalist.org/photos/93890709"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/54094268/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/54094268/large.jpg",
+          "width": 1536,
+          "height": 2048,
+          "credit": "(c) Sandy Wolkenberg, some rights reserved (CC BY)",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/54094268"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/202819744/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/202819744/large.jpg",
+          "width": 1536,
+          "height": 2048,
+          "credit": "(c) Sandy Wolkenberg, some rights reserved (CC BY)",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/202819744"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/122245801/medium.jpeg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/122245801/large.jpeg",
+          "width": 2048,
+          "height": 1365,
+          "credit": "no rights reserved",
+          "licence": "cc0",
+          "source": "https://www.inaturalist.org/photos/122245801"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/102372191/medium.jpeg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/102372191/large.jpeg",
+          "width": 2048,
+          "height": 1536,
+          "credit": "(c) Alexis Tinker-Tsavalas, some rights reserved (CC BY)",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/102372191"
+        }
+      ],
+      "gbifKey": 3120946
+    },
+    "indian-borage": {
+      "inatId": 963468,
+      "inatName": "Coleus amboinicus",
+      "observations": 12087,
+      "wikipedia": "https://en.wikipedia.org/wiki/Plectranthus_amboinicus",
+      "photos": [
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/204367596/medium.jpeg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/204367596/large.jpeg",
+          "width": 2048,
+          "height": 1536,
+          "credit": "no rights reserved, uploaded by 葉子",
+          "licence": "cc0",
+          "source": "https://www.inaturalist.org/photos/204367596"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/123988043/medium.jpeg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/123988043/large.jpeg",
+          "width": 2048,
+          "height": 1536,
+          "credit": "no rights reserved, uploaded by 葉子",
+          "licence": "cc0",
+          "source": "https://www.inaturalist.org/photos/123988043"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/204367574/medium.jpeg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/204367574/large.jpeg",
+          "width": 2048,
+          "height": 1536,
+          "credit": "no rights reserved, uploaded by 葉子",
+          "licence": "cc0",
+          "source": "https://www.inaturalist.org/photos/204367574"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/281809528/medium.jpeg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/281809528/large.jpeg",
+          "width": 2048,
+          "height": 1365,
+          "credit": "(c) Ricard Busquets Reverte, some rights reserved (CC BY)",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/281809528"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/476031298/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/476031298/large.jpg",
+          "width": 1536,
+          "height": 2048,
+          "credit": "(c) Owen VanAntwerpen, some rights reserved (CC BY-SA)",
+          "licence": "cc-by-sa",
+          "source": "https://www.inaturalist.org/photos/476031298"
+        }
+      ],
+      "gbifKey": 5341313
+    },
+    "noni": {
+      "inatId": 121022,
+      "inatName": "Morinda citrifolia",
+      "observations": 19188,
+      "wikipedia": "https://en.wikipedia.org/wiki/Morinda citrifolia",
+      "photos": [
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/231162626/medium.jpeg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/231162626/large.jpeg",
+          "width": 2048,
+          "height": 1536,
+          "credit": "no rights reserved, uploaded by 葉子",
+          "licence": "cc0",
+          "source": "https://www.inaturalist.org/photos/231162626"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/348163193/medium.jpeg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/348163193/large.jpeg",
+          "width": 2048,
+          "height": 1409,
+          "credit": "(c) Ricard Busquets Reverte, some rights reserved (CC BY), uploaded by Ricard Busquets Reverte",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/348163193"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/371006557/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/371006557/large.jpg",
+          "width": 2048,
+          "height": 1536,
+          "credit": "(c) Steve Fitzgerald, some rights reserved (CC BY-SA), uploaded by Steve Fitzgerald",
+          "licence": "cc-by-sa",
+          "source": "https://www.inaturalist.org/photos/371006557"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/371006811/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/371006811/large.jpg",
+          "width": 2048,
+          "height": 1536,
+          "credit": "(c) Steve Fitzgerald, some rights reserved (CC BY-SA), uploaded by Steve Fitzgerald",
+          "licence": "cc-by-sa",
+          "source": "https://www.inaturalist.org/photos/371006811"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/105341351/medium.jpeg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/105341351/large.jpeg",
+          "width": 1536,
+          "height": 2048,
+          "credit": "no rights reserved",
+          "licence": "cc0",
+          "source": "https://www.inaturalist.org/photos/105341351"
+        }
+      ],
+      "gbifKey": 5339879
+    },
+    "chamber-bitter": {
+      "inatId": 166758,
+      "inatName": "Phyllanthus urinaria",
+      "observations": 17222,
+      "wikipedia": "https://en.wikipedia.org/wiki/Phyllanthus urinaria",
+      "photos": [
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/265483509/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/265483509/large.jpg",
+          "width": 2048,
+          "height": 1371,
+          "credit": "(c) Douglas Goldman, some rights reserved (CC BY-SA), uploaded by Douglas Goldman",
+          "licence": "cc-by-sa",
+          "source": "https://www.inaturalist.org/photos/265483509"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/402358239/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/402358239/large.jpg",
+          "width": 2048,
+          "height": 1536,
+          "credit": "(c) scallions, some rights reserved (CC BY)",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/402358239"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/326127126/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/326127126/large.jpg",
+          "width": 2047,
+          "height": 2048,
+          "credit": "(c) M. Whitson, some rights reserved (CC BY)",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/326127126"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/223679720/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/223679720/large.jpg",
+          "width": 2048,
+          "height": 1152,
+          "credit": "(c) 黄彦豪, some rights reserved (CC BY)",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/223679720"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/588566552/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/588566552/large.jpg",
+          "width": 1536,
+          "height": 2048,
+          "credit": "no rights reserved",
+          "licence": "cc0",
+          "source": "https://www.inaturalist.org/photos/588566552"
+        }
+      ],
+      "gbifKey": 5382780
+    },
+    "jiaogulan": {
+      "inatId": 550198,
+      "inatName": "Gynostemma pentaphyllum",
+      "observations": 2206,
+      "wikipedia": "http://en.wikipedia.org/wiki/Gynostemma_pentaphyllum",
+      "photos": [
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/327626936/medium.jpeg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/327626936/large.jpeg",
+          "width": 2048,
+          "height": 1536,
+          "credit": "(c) Alexander Wentworth, some rights reserved (CC BY), uploaded by Alexander Wentworth",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/327626936"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/23112320/medium.jpeg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/23112320/large.jpeg",
+          "width": 2048,
+          "height": 1365,
+          "credit": "(c) Cheng-Te Hsu, some rights reserved (CC BY)",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/23112320"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/627977482/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/627977482/large.jpg",
+          "width": 2048,
+          "height": 1536,
+          "credit": "(c) Yinling Chen, some rights reserved (CC BY)",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/627977482"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/451546145/medium.jpeg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/451546145/large.jpeg",
+          "width": 2048,
+          "height": 1365,
+          "credit": "(c) WATANABE Hitoshi 渡辺仁, some rights reserved (CC BY)",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/451546145"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/619296201/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/619296201/large.jpg",
+          "width": 1536,
+          "height": 2048,
+          "credit": "(c) jimmy, some rights reserved (CC BY)",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/619296201"
+        }
+      ],
+      "gbifKey": 7317960
+    },
+    "wood-ear": {
+      "inatId": 179230,
+      "inatName": "Auricularia cornea",
+      "observations": 11126,
+      "wikipedia": "https://en.wikipedia.org/wiki/Auricularia cornea",
+      "photos": [
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/120283404/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/120283404/large.jpg",
+          "width": 2048,
+          "height": 1645,
+          "credit": "(c) Sunčana Bradley, some rights reserved (CC BY), uploaded by Sunčana Bradley",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/120283404"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/77357505/medium.jpeg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/77357505/large.jpeg",
+          "width": 1536,
+          "height": 2048,
+          "credit": "(c) foreverfungi, some rights reserved (CC BY), uploaded by foreverfungi",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/77357505"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/11648986/medium.jpeg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/11648986/large.jpeg",
+          "width": 2048,
+          "height": 1536,
+          "credit": "(c) David Whyte, some rights reserved (CC BY-SA), uploaded by David Whyte",
+          "licence": "cc-by-sa",
+          "source": "https://www.inaturalist.org/photos/11648986"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/42465287/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/42465287/large.jpg",
+          "width": 1536,
+          "height": 2048,
+          "credit": "no rights reserved, uploaded by phoebeandrews",
+          "licence": "cc0",
+          "source": "https://www.inaturalist.org/photos/42465287"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/164355270/medium.jpeg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/164355270/large.jpeg",
+          "width": 1600,
+          "height": 1200,
+          "credit": "(c) Jacqui Geux, some rights reserved (CC BY), uploaded by Jacqui Geux",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/164355270"
+        }
+      ],
+      "gbifKey": 5249287
+    },
+    "straw-mushroom": {
+      "inatId": 179054,
+      "inatName": "Volvariella volvacea",
+      "observations": 807,
+      "wikipedia": "https://en.wikipedia.org/wiki/Volvariella volvacea",
+      "photos": [
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/259047619/medium.jpeg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/259047619/large.jpeg",
+          "width": 2048,
+          "height": 1562,
+          "credit": "(c) Kurt Miller, some rights reserved (CC BY-SA)",
+          "licence": "cc-by-sa",
+          "source": "https://www.inaturalist.org/photos/259047619"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/394451734/medium.jpeg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/394451734/large.jpeg",
+          "width": 2048,
+          "height": 1537,
+          "credit": "(c) Kurt Miller, some rights reserved (CC BY-SA)",
+          "licence": "cc-by-sa",
+          "source": "https://www.inaturalist.org/photos/394451734"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/259009871/medium.jpeg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/259009871/large.jpeg",
+          "width": 1536,
+          "height": 2048,
+          "credit": "(c) Kurt Miller, some rights reserved (CC BY-SA)",
+          "licence": "cc-by-sa",
+          "source": "https://www.inaturalist.org/photos/259009871"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/406083689/medium.jpeg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/406083689/large.jpeg",
+          "width": 2048,
+          "height": 1536,
+          "credit": "(c) Kurt Miller, some rights reserved (CC BY-SA)",
+          "licence": "cc-by-sa",
+          "source": "https://www.inaturalist.org/photos/406083689"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/429865140/medium.jpeg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/429865140/large.jpeg",
+          "width": 1536,
+          "height": 2048,
+          "credit": "(c) Turner Brockman, some rights reserved (CC BY-SA)",
+          "licence": "cc-by-sa",
+          "source": "https://www.inaturalist.org/photos/429865140"
+        }
+      ],
+      "gbifKey": 5241445
+    },
+    "snow-fungus": {
+      "inatId": 143384,
+      "inatName": "Tremella fuciformis",
+      "observations": 16735,
+      "wikipedia": "https://en.wikipedia.org/wiki/Tremella fuciformis",
+      "photos": [
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/99916366/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/99916366/large.jpg",
+          "width": 1536,
+          "height": 2048,
+          "credit": "(c) Alex Abair, some rights reserved (CC BY), uploaded by Alex Abair",
+          "licence": "cc-by",
+          "source": "https://www.inaturalist.org/photos/99916366"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/13274757/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/13274757/large.jpg",
+          "width": 640,
+          "height": 426,
+          "credit": "(c) Dan Molter, some rights reserved (CC BY-SA)",
+          "licence": "cc-by-sa",
+          "source": "https://www.inaturalist.org/photos/13274757"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/5250345/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/5250345/large.jpg",
+          "width": 640,
+          "height": 495,
+          "credit": "(c) Ron Pastorino, some rights reserved (CC BY-SA)",
+          "licence": "cc-by-sa",
+          "source": "https://www.inaturalist.org/photos/5250345"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/13274754/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/13274754/large.jpg",
+          "width": 1248,
+          "height": 840,
+          "credit": "(c) Japonica, some rights reserved (CC BY-SA)",
+          "licence": "cc-by-sa",
+          "source": "https://www.inaturalist.org/photos/13274754"
+        },
+        {
+          "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/5250347/medium.jpg",
+          "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/5250347/large.jpg",
+          "width": 640,
+          "height": 479,
+          "credit": "(c) dario.z, some rights reserved (CC BY-SA)",
+          "licence": "cc-by-sa",
+          "source": "https://www.inaturalist.org/photos/5250347"
+        }
+      ],
+      "gbifKey": 5237434
+    }
+  },
+  "compounds": {
+    "histamine": {
+      "cid": 774,
+      "formula": "C5H9N3",
+      "weight": 111.15
+    },
+    "quercetin": {
+      "cid": 5280343,
+      "formula": "C15H10O7",
+      "weight": 302.23
+    },
+    "beta-sitosterol": {
+      "cid": 222284,
+      "formula": "C29H50O",
+      "weight": 414.7
+    },
+    "caffeoylmalic acid": {
+      "cid": 6124299,
+      "formula": "C13H12O8",
+      "weight": 296.23
+    },
+    "apigenin": {
+      "cid": 5280443,
+      "formula": "C15H10O5",
+      "weight": 270.24
+    },
+    "alpha-bisabolol": {
+      "cid": 1549992,
+      "formula": "C15H26O",
+      "weight": 222.37
+    },
+    "chamazulene": {
+      "cid": 10719,
+      "formula": "C14H16",
+      "weight": 184.28
+    },
+    "matricin": {
+      "cid": 92265,
+      "formula": "C17H22O5",
+      "weight": 306.4
+    },
+    "chrysanthemin": {
+      "cid": 44256715,
+      "formula": "C21H21O11+",
+      "weight": 449.4
+    },
+    "rutin": {
+      "cid": 5280805,
+      "formula": "C27H30O16",
+      "weight": 610.5
+    },
+    "chlorogenic acid": {
+      "cid": 1794427,
+      "formula": "C16H18O9",
+      "weight": 354.31
+    },
+    "sambunigrin": {
+      "cid": 91434,
+      "formula": "C14H17NO6",
+      "weight": 295.29
+    },
+    "hyperforin": {
+      "cid": 441298,
+      "formula": "C35H52O4",
+      "weight": 536.8
+    },
+    "hypericin": {
+      "cid": 3663,
+      "formula": "C30H16O8",
+      "weight": 504.4
+    },
+    "hyperoside": {
+      "cid": 5281643,
+      "formula": "C21H20O12",
+      "weight": 464.4
+    },
+    "luteolin": {
+      "cid": 5280445,
+      "formula": "C15H10O6",
+      "weight": 286.24
+    },
+    "betonicine": {
+      "cid": 164642,
+      "formula": "C7H13NO3",
+      "weight": 159.18
+    },
+    "eucalyptol": {
+      "cid": 2758,
+      "formula": "C10H18O",
+      "weight": 154.25
+    },
+    "taraxasterol": {
+      "cid": 115250,
+      "formula": "C30H50O",
+      "weight": 426.7
+    },
+    "chicoric acid": {
+      "cid": 5281764,
+      "formula": "C22H18O12",
+      "weight": 474.4
+    },
+    "aucubin": {
+      "cid": 91458,
+      "formula": "C15H22O9",
+      "weight": 346.33
+    },
+    "acteoside": {
+      "cid": 5281800,
+      "formula": "C29H36O15",
+      "weight": 624.6
+    },
+    "faradiol": {
+      "cid": 9846222,
+      "formula": "C30H50O2",
+      "weight": 442.7
+    },
+    "lutein": {
+      "cid": 5281243,
+      "formula": "C40H56O2",
+      "weight": 568.9
+    },
+    "isorhamnetin": {
+      "cid": 5281654,
+      "formula": "C16H12O7",
+      "weight": 316.26
+    },
+    "oleanolic acid": {
+      "cid": 10494,
+      "formula": "C30H48O3",
+      "weight": 456.7
+    },
+    "menthol": {
+      "cid": 1254,
+      "formula": "C10H20O",
+      "weight": 156.26
+    },
+    "menthone": {
+      "cid": 26447,
+      "formula": "C10H18O",
+      "weight": 154.25
+    },
+    "rosmarinic acid": {
+      "cid": 5281792,
+      "formula": "C18H16O8",
+      "weight": 360.3
+    },
+    "valerenic acid": {
+      "cid": 6440940,
+      "formula": "C15H22O2",
+      "weight": 234.33
+    },
+    "isovaleric acid": {
+      "cid": 10430,
+      "formula": "C5H10O2",
+      "weight": 102.13
+    },
+    "valtrate": {
+      "cid": 442436,
+      "formula": "C22H30O8",
+      "weight": 422.5
+    },
+    "alliin": {
+      "cid": 9576089,
+      "formula": "C6H11NO3S",
+      "weight": 177.22
+    },
+    "allicin": {
+      "cid": 65036,
+      "formula": "C6H10OS2",
+      "weight": 162.3
+    },
+    "kaempferol": {
+      "cid": 5280863,
+      "formula": "C15H10O6",
+      "weight": 286.24
+    },
+    "6-gingerol": {
+      "cid": 442793,
+      "formula": "C17H26O4",
+      "weight": 294.4
+    },
+    "6-shogaol": {
+      "cid": 5281794,
+      "formula": "C17H24O3",
+      "weight": 276.4
+    },
+    "zingerone": {
+      "cid": 31211,
+      "formula": "C11H14O3",
+      "weight": 194.23
+    },
+    "zingiberene": {
+      "cid": 92776,
+      "formula": "C15H24",
+      "weight": 204.35
+    },
+    "curcumin": {
+      "cid": 969516,
+      "formula": "C21H20O6",
+      "weight": 368.4
+    },
+    "demethoxycurcumin": {
+      "cid": 5469424,
+      "formula": "C20H18O5",
+      "weight": 338.4
+    },
+    "ar-turmerone": {
+      "cid": 160512,
+      "formula": "C15H20O",
+      "weight": 216.32
+    },
+    "procyanidin B2": {
+      "cid": 122738,
+      "formula": "C30H26O12",
+      "weight": 578.5
+    },
+    "vitexin": {
+      "cid": 5280441,
+      "formula": "C21H20O10",
+      "weight": 432.4
+    },
+    "citral": {
+      "cid": 638011,
+      "formula": "C10H16O",
+      "weight": 152.23
+    },
+    "citronellal": {
+      "cid": 7794,
+      "formula": "C10H18O",
+      "weight": 154.25
+    },
+    "ganoderic acid A": {
+      "cid": 471002,
+      "formula": "C30H44O7",
+      "weight": 516.7
+    },
+    "ergosterol": {
+      "cid": 444679,
+      "formula": "C28H44O",
+      "weight": 396.6
+    },
+    "hericenone C": {
+      "cid": 15658905,
+      "formula": "C35H54O6",
+      "weight": 570.8
+    },
+    "erinacine A": {
+      "cid": 10410568,
+      "formula": "C25H36O6",
+      "weight": 432.5
+    },
+    "ergothioneine": {
+      "cid": 5351619,
+      "formula": "C9H15N3O2S",
+      "weight": 229.3
+    },
+    "betulinic acid": {
+      "cid": 64971,
+      "formula": "C30H48O3",
+      "weight": 456.7
+    },
+    "inotodiol": {
+      "cid": 44422314,
+      "formula": "C30H50O2",
+      "weight": 442.7
+    },
+    "oxalic acid": {
+      "cid": 971,
+      "formula": "C2H2O4",
+      "weight": 90.03
+    },
+    "eritadenine": {
+      "cid": 159961,
+      "formula": "C9H11N5O4",
+      "weight": 253.22
+    },
+    "lenthionine": {
+      "cid": 67521,
+      "formula": "C2H4S5",
+      "weight": 188.4
+    },
+    "cordycepin": {
+      "cid": 6303,
+      "formula": "C10H13N5O3",
+      "weight": 251.24
+    },
+    "adenosine": {
+      "cid": 60961,
+      "formula": "C10H13N5O4",
+      "weight": 267.24
+    },
+    "mannitol": {
+      "cid": 6251,
+      "formula": "C6H14O6",
+      "weight": 182.17
+    },
+    "lovastatin": {
+      "cid": 53232,
+      "formula": "C24H36O5",
+      "weight": 404.5
+    },
+    "asiaticoside": {
+      "cid": 11954171,
+      "formula": "C48H78O19",
+      "weight": 959.1
+    },
+    "madecassoside": {
+      "cid": 24825675,
+      "formula": "C48H78O20",
+      "weight": 975.1
+    },
+    "asiatic acid": {
+      "cid": 119034,
+      "formula": "C30H48O5",
+      "weight": 488.7
+    },
+    "decanoyl acetaldehyde": {
+      "cid": 122640,
+      "formula": "C12H22O2",
+      "weight": 198.3
+    },
+    "2-undecanone": {
+      "cid": 8163,
+      "formula": "C11H22O",
+      "weight": 170.29
+    },
+    "quercitrin": {
+      "cid": 5280459,
+      "formula": "C21H20O11",
+      "weight": 448.4
+    },
+    "perillaldehyde": {
+      "cid": 16441,
+      "formula": "C10H14O",
+      "weight": 150.22
+    },
+    "perilla ketone": {
+      "cid": 68381,
+      "formula": "C10H14O2",
+      "weight": 166.22
+    },
+    "myrcene": {
+      "cid": 31253,
+      "formula": "C10H16",
+      "weight": 136.23
+    },
+    "geraniol": {
+      "cid": 637566,
+      "formula": "C10H18O",
+      "weight": 154.25
+    },
+    "isovitexin": {
+      "cid": 162350,
+      "formula": "C21H20O10",
+      "weight": 432.4
+    },
+    "neferine": {
+      "cid": 159654,
+      "formula": "C38H44N2O6",
+      "weight": 624.8
+    },
+    "liensinine": {
+      "cid": 160644,
+      "formula": "C37H42N2O6",
+      "weight": 610.7
+    },
+    "nuciferine": {
+      "cid": 10146,
+      "formula": "C19H21NO2",
+      "weight": 295.4
+    },
+    "mimosine": {
+      "cid": 440473,
+      "formula": "C8H10N2O4",
+      "weight": 198.18
+    },
+    "orientin": {
+      "cid": 5281675,
+      "formula": "C21H20O11",
+      "weight": 448.4
+    },
+    "hypaphorine": {
+      "cid": 442106,
+      "formula": "C14H18N2O2",
+      "weight": 246.3
+    },
+    "erysovine": {
+      "cid": 5317203,
+      "formula": "C18H21NO3",
+      "weight": 299.4
+    },
+    "erythraline": {
+      "cid": 5317205,
+      "formula": "C18H19NO3",
+      "weight": 297.3
+    },
+    "momordicin I": {
+      "cid": 124506214,
+      "formula": "C30H48O4",
+      "weight": 472.7
+    },
+    "vicine": {
+      "cid": 135413566,
+      "formula": "C10H16N4O7",
+      "weight": 304.26
+    },
+    "guaijaverin": {
+      "cid": 5481224,
+      "formula": "C20H18O11",
+      "weight": 434.3
+    },
+    "ellagic acid": {
+      "cid": 5281855,
+      "formula": "C14H6O8",
+      "weight": 302.19
+    },
+    "andrographolide": {
+      "cid": 5318517,
+      "formula": "C20H30O5",
+      "weight": 350.4
+    },
+    "neoandrographolide": {
+      "cid": 9848024,
+      "formula": "C26H40O8",
+      "weight": 480.6
+    },
+    "14-deoxy-11,12-didehydroandrographolide": {
+      "cid": 5708351,
+      "formula": "C20H28O4",
+      "weight": 332.4
+    },
+    "eugenol": {
+      "cid": 3314,
+      "formula": "C10H12O2",
+      "weight": 164.2
+    },
+    "ursolic acid": {
+      "cid": 64945,
+      "formula": "C30H48O3",
+      "weight": 456.7
+    },
+    "sinensetin": {
+      "cid": 145659,
+      "formula": "C20H20O7",
+      "weight": 372.4
+    },
+    "eupatorin": {
+      "cid": 97214,
+      "formula": "C18H16O7",
+      "weight": 344.3
+    },
+    "decanal": {
+      "cid": 8175,
+      "formula": "C10H20O",
+      "weight": 156.26
+    },
+    "dodecanal": {
+      "cid": 8194,
+      "formula": "C12H24O",
+      "weight": 184.32
+    },
+    "beta-caryophyllene": {
+      "cid": 5281515,
+      "formula": "C15H24",
+      "weight": 204.35
+    },
+    "alpha-thujone": {
+      "cid": 261491,
+      "formula": "C10H16O",
+      "weight": 152.23
+    },
+    "camphor": {
+      "cid": 2537,
+      "formula": "C10H16O",
+      "weight": 152.23
+    },
+    "carvacrol": {
+      "cid": 10364,
+      "formula": "C10H14O",
+      "weight": 150.22
+    },
+    "thymol": {
+      "cid": 6989,
+      "formula": "C10H14O",
+      "weight": 150.22
+    },
+    "scopoletin": {
+      "cid": 5280460,
+      "formula": "C10H8O4",
+      "weight": 192.17
+    },
+    "damnacanthal": {
+      "cid": 2948,
+      "formula": "C16H10O5",
+      "weight": 282.25
+    },
+    "deacetylasperulosidic acid": {
+      "cid": 12315350,
+      "formula": "C16H22O11",
+      "weight": 390.34
+    },
+    "corilagin": {
+      "cid": 73568,
+      "formula": "C27H22O18",
+      "weight": 634.5
+    },
+    "geraniin": {
+      "cid": 3001497,
+      "formula": "C41H28O27",
+      "weight": 952.6
+    },
+    "phyllanthin": {
+      "cid": 358901,
+      "formula": "C24H34O6",
+      "weight": 418.5
+    },
+    "ginsenoside Rb1": {
+      "cid": 9898279,
+      "formula": "C54H92O23",
+      "weight": 1109.3
+    }
+  }
+}
