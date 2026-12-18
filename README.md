@@ -21,6 +21,12 @@ page stays blank.
 registry, put a `.npmrc` with `registry=…` in this folder; it is ignored by git, and npm swaps
 the host for you.
 
+## Online
+
+A push to `main` puts the site online at https://simples.girafe.live two to three minutes later:
+GitHub builds it (Actions > Publish the site) and the server fetches the build by itself. How that
+works, and how to install it on a server: `deploy/README.md`.
+
 ## Where things live
 
 | What | File |

@@ -1,0 +1,175 @@
+# Publish the site: runs at each push to main (or by hand: Actions > Publish the site > Run workflow).
+#
+#   build   builds the site and pushes the built files to the branch "site" of this repository.
+#           That is all GitHub does: it never connects to the server and holds no key for it.
+#   live    waits until the public address shows that build. The server fetches it by itself:
+#           every two minutes it looks at the branch "site" (deploy/simples-update.sh, see deploy/README.md).
+#   try     installs the site on this throwaway GitHub machine with the very scripts the server
+#           uses (deploy/install-on-server.sh), and checks that nginx hands out the build. So a
+#           mistake in those scripts shows here, not on the server.
+#
+# Nothing to set in the repository settings: no secret, no variable.
+name: Publish the site
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+env:
+  SITE: https://simples.girafe.live
+
+concurrency:
+  group: publish-site
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    name: Build and hand over
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+
+      - name: Install
+        run: npm ci
+
+      - name: Build
+        run: npm run build
+
+      - name: Say which build it is
+        run: |
+          printf '{"commit":"%s","built":"%s"}\n' "$GITHUB_SHA" "$(date -u +%Y-%m-%dT%H:%M:%SZ)" > dist/version.json
+          test -s dist/index.html
+
+      # The branch "site" holds only the newest build, as one commit with no history, so the
+      # repository does not grow with each publish.
+      - name: Push the built files to the branch "site"
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cd dist
+          git init -q -b site
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Site built from $GITHUB_SHA"
+          git push -q --force "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" site
+          echo "Build of ${GITHUB_SHA:0:7} is on the branch \"site\"." >> "$GITHUB_STEP_SUMMARY"
+
+  live:
+    name: Wait for the server to show it
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - name: Ask the public address
+        run: |
+          url="$SITE/version.json"
+          host="${SITE#https://}"
+          if ! getent hosts "$host" > /dev/null; then
+            echo "::notice::The address $host does not exist yet, so the site is not online. The build waits on the branch \"site\"."
+            echo "Not online yet: the address $host does not exist." >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          for try in $(seq 1 48); do
+            code="$(curl -sS -m 10 -o body -w '%{http_code}' "$url?build=$GITHUB_SHA" 2> /dev/null || true)"
+            if grep -F "$GITHUB_SHA" body > /dev/null 2>&1; then
+              echo "Live: $SITE shows build ${GITHUB_SHA:0:7}." | tee -a "$GITHUB_STEP_SUMMARY"
+              exit 0
+            fi
+            # After a minute: something answers (no server error) but it has never been this site. That is a
+            # server where the site is not installed yet, not a failed update.
+            if [ "$try" -ge 6 ] && [ "${code:-000}" != 000 ] && [ "$code" -lt 500 ] && ! grep -F '"commit"' body > /dev/null 2>&1; then
+              echo "::warning::$host answers, but not with this site: it is not installed on the server yet (see deploy/README.md). The build waits on the branch \"site\"."
+              echo "Not online yet: $host answers, but the site is not installed on the server." >> "$GITHUB_STEP_SUMMARY"
+              exit 0
+            fi
+            sleep 10
+          done
+          echo "::error::After 8 minutes $url still does not show build ${GITHUB_SHA:0:7}. On the server, look at /var/www/simples/update.log, or run: ~/.local/bin/simples-update --say"
+          echo "The server did not take build ${GITHUB_SHA:0:7} within 8 minutes." >> "$GITHUB_STEP_SUMMARY"
+          exit 1
+
+  try:
+    name: Try the server's scripts here
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: nginx, running
+        run: |
+          command -v nginx > /dev/null || { sudo apt-get update -q && sudo apt-get install -y -q nginx; }
+          sudo systemctl start nginx
+          nginx -v
+
+      - name: Install as on the server
+        run: bash deploy/install-on-server.sh
+
+      - name: nginx hands out this build
+        run: |
+          host="${SITE#https://}"
+          ask() { curl -sS -m 10 -o /tmp/body -w '%{http_code}' -H "Host: $host" "http://127.0.0.1$1"; }
+          must() { if [ "$2" = "$3" ]; then echo "ok    $1"; else echo "::error::$1: expected $3, got $2"; exit 1; fi; }
+
+          must "version.json answers" "$(ask /version.json)" 200
+          grep -F "$GITHUB_SHA" /tmp/body > /dev/null || { echo "::error::version.json is not this build: $(cat /tmp/body)"; exit 1; }
+          echo "ok    version.json names this build"
+          must "the home page answers" "$(ask /)" 200
+          grep -F '<div id="root">' /tmp/body > /dev/null || { echo "::error::the home page is not the site's page"; exit 1; }
+          must "a page of the site (no such file) gives the site's page" "$(ask /species/chaga)" 200
+          grep -F '<div id="root">' /tmp/body > /dev/null || { echo "::error::a deep address does not give the site's page"; exit 1; }
+          must "a missing built file is a 404, not the page" "$(ask /assets/nothing.js)" 404
+          must "a dot file is not handed out" "$(ask /.lock)" 404
+          asset="$(ls /var/www/simples/current/assets/*.js | head -n 1)"
+          must "a built file answers" "$(ask "/assets/$(basename "$asset")")" 200
+          curl -sS -m 10 -I -H "Host: $host" "http://127.0.0.1/assets/$(basename "$asset")" | grep -i 'cache-control: .*immutable' > /dev/null \
+            || { echo "::error::built files are not marked as kept"; exit 1; }
+          echo "ok    built files are marked to be kept by browsers"
+
+      - name: A second run changes nothing
+        run: |
+          before="$(readlink /var/www/simples/current)"
+          ~/.local/bin/simples-update --say
+          bash deploy/install-on-server.sh
+          test "$before" = "$(readlink /var/www/simples/current)"
+          test "$(crontab -l | grep -c simples-update)" = 1
+          echo "ok    same build, one line in the crontab"
+
+      - name: A build that is not plain files is refused
+        run: |
+          # A pretend repository whose branch "site" holds a link: the update must refuse it and keep the site.
+          fake="$RUNNER_TEMP/fake"
+          root="$RUNNER_TEMP/www"
+          mkdir -p "$fake" "$root"
+          git -C "$fake" init -q -b site
+          git -C "$fake" config user.name test
+          git -C "$fake" config user.email test@example.invalid
+          echo page > "$fake/index.html"
+          echo '{"commit":"x"}' > "$fake/version.json"
+          git -C "$fake" add -A
+          git -C "$fake" commit -q -m good
+          SIMPLES_ROOT="$root" SIMPLES_REPO="$fake" ~/.local/bin/simples-update --say
+          test -f "$root/current/index.html"
+          good="$(readlink "$root/current")"
+          ln -s /etc/passwd "$fake/secret.txt"
+          git -C "$fake" add -A
+          git -C "$fake" commit -q -m bad
+          if SIMPLES_ROOT="$root" SIMPLES_REPO="$fake" ~/.local/bin/simples-update --say; then
+            echo "::error::a build with a link in it was accepted"
+            exit 1
+          fi
+          test "$good" = "$(readlink "$root/current")"
+          SIMPLES_ROOT="$root" SIMPLES_REPO="$fake" ~/.local/bin/simples-update --say
+          echo "ok    refused, the site stayed, and it is not tried again"
