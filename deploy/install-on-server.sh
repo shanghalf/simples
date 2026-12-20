@@ -16,8 +16,8 @@
 # Another address than simples.girafe.live:  SIMPLES_DOMAIN=plants.example.org bash deploy/install-on-server.sh
 # (then change SITE at the top of .github/workflows/publish.yml too).
 #
-# When sudo asks for a password that cannot be typed (a script, an agent), it stops and prints the one
-# command to run by hand.
+# When sudo needs a password, it asks for it itself if someone is at the keyboard. With nobody to type
+# it (a script, an agent), it stops and prints the one command to run by hand.
 
 set -euo pipefail
 
@@ -122,6 +122,10 @@ main() {
     echo "Already there and up to date."
   elif sudo -n true 2> /dev/null; then
     sudo bash "$SELF" --root-part "$me" "$DOMAIN"
+  elif [ -t 0 ]; then
+    # Someone is at the keyboard (a terminal, or "ssh -t" from another machine): sudo asks them itself.
+    echo "This part needs root: sudo asks for your password now."
+    sudo bash "$SELF" --root-part "$me" "$DOMAIN" || die "The part that needs root did not go through (see above). Nothing else was done."
   else
     cat <<EOF
 sudo needs your password here. Run this one command yourself, in a terminal on this machine:

@@ -34,14 +34,22 @@ git clone --depth 1 https://github.com/shanghalf/simples.git ~/simples-setup
 bash ~/simples-setup/deploy/install-on-server.sh
 ```
 
+Or the same in one line from another computer, with nothing to type on the server but passwords
+(`-t` lets `sudo` ask for its password through the connection):
+
+```
+ssh -t <user>@<machine> "rm -rf ~/simples-setup && git clone --depth 1 https://github.com/shanghalf/simples.git ~/simples-setup && bash ~/simples-setup/deploy/install-on-server.sh"
+```
+
 The script says what it does at each step:
 
 1. **Needs root** (through `sudo`): makes `/var/www/simples`, owned by the user, and the nginx site
    `/etc/nginx/sites-available/simples` (linked in `sites-enabled`). It runs `nginx -t` before
    reloading; if that check fails it takes its site out again and does **not** reload, so the other
    sites keep running as they were.
-   If `sudo` asks for a password that the one running the script cannot type, the script stops and
-   prints one command for the owner to run by hand; then run the script again.
+   If `sudo` needs a password, it asks for it itself when someone is at the keyboard. When nobody
+   can type it (an agent runs the script), the script stops and prints one command for the owner to
+   run by hand; then run the script again.
 2. Installs `~/.local/bin/simples-update` and runs it once: the newest build comes down.
 3. Adds one line to the user's crontab (the other lines are kept; the crontab as it was is saved in
    `~/crontab-before-simples.txt`).
