@@ -13,7 +13,7 @@ import type { Continent, Evidence, Kind, Lookalike, Purpose, Safety } from '../d
 const n = (value: number) => value.toLocaleString('en');
 const records = (count: number) => `${n(count)} ${count === 1 ? 'record' : 'records'}`;
 
-/** Every piece of interface text. vi.ts must provide the same keys. */
+/** Every piece of interface text. vi.ts and fr.ts must provide the same keys. */
 export const en = {
   locale: 'en',
   siteTitle: 'Simples: medicinal plants and mushrooms',
@@ -77,6 +77,8 @@ export const en = {
     useFood: 'edible',
     purposeLabel: 'Health need',
     purposeAny: 'any need',
+    /** The needs as they read inside the sentence. French gives them an article ("la digestion"). */
+    purposes: purposeLabels as Record<Purpose, string>,
     whereLabel: 'Where it grows',
     anywhere: 'anywhere',
     nearMe: 'near me',

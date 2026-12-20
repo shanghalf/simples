@@ -2,6 +2,21 @@ import type { Strings } from './en.ts';
 
 const n = (value: number) => value.toLocaleString('vi');
 
+const purpose: Strings['purpose'] = {
+  digestion: 'tiêu hóa',
+  sleep: 'giấc ngủ',
+  mood: 'căng thẳng và tâm trạng',
+  immunity: 'miễn dịch',
+  respiratory: 'ho và cảm lạnh',
+  skin: 'da và vết thương',
+  pain: 'đau nhức xương khớp',
+  heart: 'tim mạch',
+  cognition: 'trí nhớ và sự tập trung',
+  urinary: 'bàng quang và tuyến tiền liệt',
+  energy: 'sức bền và năng lượng',
+  metabolic: 'đường huyết và mỡ máu',
+};
+
 export const vi: Strings = {
   locale: 'vi',
   siteTitle: 'Simples: cây thuốc và nấm dược liệu',
@@ -32,20 +47,7 @@ export const vi: Strings = {
   kind: { plant: 'Cây', mushroom: 'Nấm' },
   tags: { medicine: 'Làm thuốc', food: 'Thực phẩm', needsCare: 'Cần thận trọng' },
 
-  purpose: {
-    digestion: 'tiêu hóa',
-    sleep: 'giấc ngủ',
-    mood: 'căng thẳng và tâm trạng',
-    immunity: 'miễn dịch',
-    respiratory: 'ho và cảm lạnh',
-    skin: 'da và vết thương',
-    pain: 'đau nhức xương khớp',
-    heart: 'tim mạch',
-    cognition: 'trí nhớ và sự tập trung',
-    urinary: 'bàng quang và tuyến tiền liệt',
-    energy: 'sức bền và năng lượng',
-    metabolic: 'đường huyết và mỡ máu',
-  },
+  purpose,
   evidence: {
     trials: {
       short: 'Thử nghiệm trên người',
@@ -116,6 +118,7 @@ export const vi: Strings = {
     useFood: 'ăn được',
     purposeLabel: 'Nhu cầu sức khỏe',
     purposeAny: 'mọi nhu cầu',
+    purposes: purpose,
     whereLabel: 'Nơi mọc',
     anywhere: 'ở mọi nơi',
     nearMe: 'gần tôi',

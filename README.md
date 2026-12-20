@@ -2,7 +2,7 @@
 
 A reference site for medicinal plants and mushrooms: what each is used for (as medicine and as
 food), what is in it, how good the evidence is, where it grows, what it can be confused with,
-and where to buy it. In English and Vietnamese.
+and where to buy it. In English, French and Vietnamese.
 
 ## Run it
 
@@ -32,9 +32,9 @@ works, and how to install it on a server: `deploy/README.md`.
 | What | File |
 | --- | --- |
 | The species: uses, compounds, range, lookalikes, safety, forms sold | `src/data/species.ts`, and `src/data/species-asia.ts` for the South-East Asian ones |
-| Interface text, English and Vietnamese | `src/i18n/en.ts`, `src/i18n/vi.ts`, and `src/pages/About.tsx` for that page |
-| Vietnamese text of each species | `src/data/vi/species-a.ts` to `species-d.ts` |
-| Shops and how a form maps to a shop search (Shopee, Lazada and Tiki in Vietnamese) | `src/data/shops.ts` |
+| Interface text, English, French and Vietnamese | `src/i18n/en.ts`, `src/i18n/fr.ts`, `src/i18n/vi.ts`, and `src/pages/About.tsx` for that page |
+| French and Vietnamese text of each species | `src/data/fr/species-a.ts` to `species-d.ts`, and the same in `src/data/vi/` |
+| Shops and how a form maps to a shop search (the French storefronts in French; Shopee, Lazada and Tiki in Vietnamese) | `src/data/shops.ts` |
 | Your own photos | `src/data/local-photos.ts` and `public/photos/<slug>/` |
 | Fetched photos, taxon ids and compound formulas | `src/data/reference.json` (generated) |
 | Colours, type and layout | `src/styles.css` |
@@ -44,22 +44,29 @@ works, and how to install it on a server: `deploy/README.md`.
 1. Add an entry to `src/data/species.ts` (or `species-asia.ts`). Copy an existing one; TypeScript flags anything missing.
 2. Run `npm run fetch-data`. It looks up the Latin name on iNaturalist and GBIF, the compounds on
    PubChem, and rewrites `src/data/reference.json`. Only species and compound names are sent.
-3. Add its Vietnamese text under the same slug in one of the `src/data/vi/` files, with every list
-   in the same order as the English one, then run `npm run check-translations`. A species without
-   a translation shows in English.
+3. Add its French and its Vietnamese text under the same slug in one of the `src/data/fr/` and
+   `src/data/vi/` files, with every list in the same order as the English one, then run
+   `npm run check-translations`. A species without a translation shows in English.
 
 ## Languages
 
-The EN / VI switch in the header changes the interface, the species text, the name shown first and
-the shops. The choice is kept in the browser; a first visit follows the browser's language.
-Search finds a species by its name in either language, with or without accents ("rau ma").
+The EN / FR / VI switch in the header changes the interface, the species text, the name shown
+first and the shops. The choice is kept in the browser; a first visit follows the browser's
+language. Search finds a species by its name in any of the languages, with or without accents
+("rau ma", "millepertuis perfore").
 
-To add a language: copy `src/i18n/vi.ts`, add it to `languages` and `strings` in
-`src/i18n/index.tsx`, add its species text to `texts` in `src/data/localise.ts`, and add its
-About text in `src/pages/About.tsx`.
+To add a language: copy `src/i18n/fr.ts`, add it to `Lang`, `languages` and `strings` in
+`src/i18n/index.tsx`, add its species text to `texts` in `src/data/localise.ts` and to
+`scripts/check-translations.mjs`, add its About text in `src/pages/About.tsx`, and, if it has its
+own shops, add them to `shopsByLang` in `src/data/shops.ts`.
 
-The Vietnamese was machine-written. Plant names in particular need a native reader: several
-European species have no settled Vietnamese name, and some lookalikes are left in English.
+In the French files the space before `:` `;` `?` `!` and inside « » is a no-break space, so that
+no line starts with a lone colon. In `src/i18n/fr.ts` and `About.tsx` it is written `\u00a0`; in
+`src/data/fr/` it is typed as the character itself.
+
+The French and the Vietnamese were machine-written. Plant names in particular need a native
+reader: several European species have no settled Vietnamese name, several Asian ones have no
+settled French name, and some Vietnamese lookalikes are left in English.
 
 ## Still to decide
 

@@ -6,16 +6,19 @@ import { localise } from '../data/localise.ts';
 import { en } from './en.ts';
 import type { Strings } from './en.ts';
 import { vi } from './vi.ts';
+import { fr } from './fr.ts';
 
-export type Lang = 'en' | 'vi';
+export type Lang = 'en' | 'vi' | 'fr';
 
 export const languages: { code: Lang; short: string; name: string }[] = [
   { code: 'en', short: 'EN', name: 'English' },
+  { code: 'fr', short: 'FR', name: 'Français' },
   { code: 'vi', short: 'VI', name: 'Tiếng Việt' },
 ];
 
 const STORAGE_KEY = 'simples.lang';
-const strings: Record<Lang, Strings> = { en, vi };
+const strings: Record<Lang, Strings> = { en, vi, fr };
+const isLang = (code: string | null): code is Lang => languages.some((l) => l.code === code);
 
 interface LangValue {
   lang: Lang;
@@ -31,11 +34,13 @@ const LangContext = createContext<LangValue | null>(null);
 function initialLang(): Lang {
   try {
     const stored = localStorage.getItem(STORAGE_KEY);
-    if (stored === 'en' || stored === 'vi') return stored;
+    if (isLang(stored)) return stored;
   } catch {
     // Storage unavailable: fall through to the browser's language.
   }
-  return navigator.language.toLowerCase().startsWith('vi') ? 'vi' : 'en';
+  // "fr-CA" and "fr" both give French; anything the site does not speak gives English.
+  const browser = navigator.language.toLowerCase().split('-')[0];
+  return isLang(browser) ? browser : 'en';
 }
 
 export function LangProvider({ children }: { children: ReactNode }) {

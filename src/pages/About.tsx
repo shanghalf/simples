@@ -130,6 +130,56 @@ const text: Record<Lang, AboutText> = {
       'Ảnh do những người đóng góp cho iNaturalist chụp và được dùng theo giấy phép ghi kèm. Mỗi ảnh cũng được ghi công ngay tại nơi nó xuất hiện.',
     source: 'nguồn',
   },
+  // \u00a0 is the space French sets before a colon and inside « », which must not break the line.
+  fr: {
+    title: 'À propos et sources',
+    intro:
+      'Les «\u00a0simples\u00a0», ce sont les plantes médicinales employées seules, une à la fois, avant qu’on ne les associe en remèdes composés. Ce site s’en tient à cette idée\u00a0: une page par plante ou par champignon, qui dit sans détour à quoi il sert, ce qu’il contient, à quel point on est sûr qu’il agit, et où il pousse.',
+    evidenceTitle: 'Jusqu’où peut-on se fier à un usage\u00a0?',
+    evidenceLead: 'Chaque usage médicinal porte l’une de ces trois marques.',
+    evidenceNote:
+      'Ces marques résument, sous la responsabilité de la rédaction, des revues publiées\u00a0; elles ne les remplacent pas. Une plante appuyée par de bons essais peut malgré tout ne pas vous convenir, et «\u00a0traditionnel\u00a0» ne veut pas dire sans danger.',
+    sourcesTitle: 'D’où viennent les informations',
+    sources: [
+      <>
+        <strong>Les usages, les composés et les précautions</strong> sont rédigés pour ce site à
+        partir d’ouvrages de pharmacognosie, de monographies de plantes médicinales et de revues
+        publiées. Ils doivent être relus par un herboriste ou un pharmacien qualifié avant que
+        l’on s’appuie sur ce site.
+      </>,
+      <>
+        <strong>Les observations proches et les saisons</strong> sont lues en direct sur {inat}, où
+        des bénévoles saisissent et confirment ce qu’ils voient. Plus d’observations, c’est
+        davantage de gens qui regardent, pas seulement davantage de plantes.
+      </>,
+      <>
+        <strong>Les cartes de répartition mondiale</strong> sont tracées à partir des données
+        détenues par {gbif}, le Système mondial d’information sur la biodiversité.
+      </>,
+      <>
+        <strong>Les dessins de structures et les formules</strong> viennent de {pubchem}.
+      </>,
+      <>
+        <strong>La recherche de lieu</strong> utilise le géocodeur d’Open-Meteo, et le fond de
+        carte est © les contributeurs d’OpenStreetMap.
+      </>,
+    ],
+    refreshed: (date) => `Dernière mise à jour des données de référence\u00a0: ${date}.`,
+    locationTitle: 'Votre position',
+    location:
+      'La position est facultative. Si vous en indiquez une, elle est arrondie à 1 km environ et envoyée à iNaturalist pour compter les observations autour de ce point. Elle n’est conservée que dans ce navigateur, et «\u00a0Oublier ma position\u00a0» l’efface.',
+    gatherTitle: 'Cueillir de façon responsable',
+    gather: [
+      'Identifiez chaque spécimen, à chaque fois. Plusieurs espèces présentées ici ont des sosies mortels.',
+      'Avant de cueillir, vérifiez à qui appartient le terrain et ce que la loi locale protège.',
+      'Prélevez peu là où l’espèce abonde, et rien là où elle est rare.',
+      'Évitez les bords de route, les bordures de champs traités et les sols pollués.',
+    ],
+    creditsTitle: 'Crédits photo',
+    credits:
+      'Les photographies sont l’œuvre de contributeurs d’iNaturalist et sont utilisées sous la licence indiquée. Chacune est aussi créditée là où elle apparaît.',
+    source: 'source',
+  },
 };
 
 export function About() {

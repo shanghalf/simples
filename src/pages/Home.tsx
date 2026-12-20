@@ -20,7 +20,10 @@ const fold = (text: string) =>
     .toLowerCase()
     .normalize('NFD')
     .replace(/[\u0300-\u036f]/g, '')
-    .replace(/đ/g, 'd');
+    .replace(/đ/g, 'd')
+    .replace(/œ/g, 'oe')
+    .replace(/æ/g, 'ae')
+    .replace(/’/g, "'");
 
 /** Names and compounds in every language, so a search works whichever one is showing. */
 const searchText = new Map(
@@ -135,7 +138,7 @@ export function Home() {
             <option value="any">{f.purposeAny}</option>
             {purposes.map((p) => (
               <option key={p} value={p}>
-                {t.purpose[p]}
+                {f.purposes[p]}
               </option>
             ))}
           </select>

@@ -1,8 +1,10 @@
 import type { Species, SpeciesText } from './types.ts';
 import { viText } from './vi/index.ts';
+import { frText } from './fr/index.ts';
 
 const texts: Record<string, Record<string, SpeciesText | undefined>> = {
   vi: viText,
+  fr: frText,
 };
 
 const cache = new Map<string, Species>();

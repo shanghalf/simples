@@ -6,7 +6,8 @@
  * `shopLinks` to the species in species.ts. Those are listed first.
  *
  * Swap the domains below for your own country's storefronts as needed. The
- * Vietnamese version of the site uses `vietnamShops` instead.
+ * Vietnamese version of the site uses `vietnamShops` instead, and the French
+ * one `franceShops`.
  */
 
 export type ProductType = 'herb' | 'supplement' | 'living' | 'fresh';
@@ -59,7 +60,31 @@ export const vietnamShops: Shop[] = [
   },
 ];
 
-const shopsByLang: Record<string, Shop[]> = { vi: vietnamShops };
+/** Shown instead when the French version is on: the same shops, on their French storefronts. */
+export const franceShops: Shop[] = [
+  {
+    name: 'Etsy',
+    sells: ['herb', 'living'],
+    searchUrl: (q) => `https://www.etsy.com/fr/search?q=${encodeURIComponent(q)}`,
+  },
+  {
+    name: 'eBay',
+    sells: ['herb', 'supplement', 'living'],
+    searchUrl: (q) => `https://www.ebay.fr/sch/i.html?_nkw=${encodeURIComponent(q)}`,
+  },
+  {
+    name: 'Amazon',
+    sells: ['herb', 'supplement', 'living'],
+    searchUrl: (q) => `https://www.amazon.fr/s?k=${encodeURIComponent(q)}`,
+  },
+  {
+    name: 'iHerb',
+    sells: ['supplement'],
+    searchUrl: (q) => `https://fr.iherb.com/search?kw=${encodeURIComponent(q)}`,
+  },
+];
+
+const shopsByLang: Record<string, Shop[]> = { vi: vietnamShops, fr: franceShops };
 
 /** Works on the English wording of a form, whatever language is showing. */
 export function productType(form: string): ProductType {
@@ -77,4 +102,6 @@ export const shopsFor = (englishForm: string, lang = 'en'): Shop[] => {
 
 /** What to type into the shop: the name, then the form unless it already says the name. */
 export const shopQuery = (name: string, form: string): string =>
-  form.toLowerCase().includes(name.toLowerCase()) ? form : `${name} ${form}`;
+  (form.toLowerCase().includes(name.toLowerCase()) ? form : `${name} ${form}`)
+    // Shops search on the apostrophe of the keyboard, not on the typographic one of the text.
+    .replace(/’/g, "'");

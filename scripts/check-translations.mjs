@@ -3,8 +3,9 @@
 // Run with: npm run check-translations
 import { species } from '../src/data/species.ts';
 import { viText } from '../src/data/vi/index.ts';
+import { frText } from '../src/data/fr/index.ts';
 
-const translations = { vi: viText };
+const translations = { vi: viText, fr: frText };
 const problems = [];
 
 for (const [lang, texts] of Object.entries(translations)) {
